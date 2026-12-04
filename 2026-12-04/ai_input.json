@@ -1,0 +1,823 @@
+{
+  "date": "2026-12-04",
+  "instructions": "依 docs/AI_WRITING_RULES.md 撰寫 history/<date>/ai_output.json；數字只能照抄本檔。",
+  "market": {
+    "close": 40963.46,
+    "chg": -1079.63,
+    "chg_pct": -2.57,
+    "money_100m": 8834.0,
+    "breadth": {
+      "up": 275,
+      "limit_up": 17,
+      "down": 715,
+      "limit_down": 0,
+      "flat": 86
+    },
+    "top_turnover": [
+      {
+        "stock_id": "2330",
+        "name": "台積電",
+        "close": 2260.0,
+        "chg_pct": -2.38,
+        "value_100m": 664.41
+      },
+      {
+        "stock_id": "2454",
+        "name": "聯發科",
+        "close": 3850.0,
+        "chg_pct": -3.63,
+        "value_100m": 474.33
+      },
+      {
+        "stock_id": "2308",
+        "name": "台達電",
+        "close": 1200.0,
+        "chg_pct": -2.83,
+        "value_100m": 321.25
+      },
+      {
+        "stock_id": "3037",
+        "name": "欣興",
+        "close": 788.0,
+        "chg_pct": -4.6,
+        "value_100m": 313.1
+      },
+      {
+        "stock_id": "6213",
+        "name": "聯茂",
+        "close": 586.0,
+        "chg_pct": 3.35,
+        "value_100m": 306.94
+      }
+    ],
+    "institutional_100m": {
+      "foreign": -412.18,
+      "sitc": 74.05,
+      "dealer": -49.21
+    }
+  },
+  "us_markets": [
+    {
+      "id": "^DJI",
+      "name": "道瓊",
+      "date": "2026-12-03",
+      "close": 51156.87,
+      "chg_pct": -0.2
+    },
+    {
+      "id": "^GSPC",
+      "name": "S&P 500",
+      "date": "2026-12-03",
+      "close": 7405.98,
+      "chg_pct": 0.06
+    },
+    {
+      "id": "^IXIC",
+      "name": "那斯達克",
+      "date": "2026-12-03",
+      "close": 24773.02,
+      "chg_pct": 0.34
+    },
+    {
+      "id": "^SOX",
+      "name": "費城半導體",
+      "date": "2026-12-03",
+      "close": 10002.29,
+      "chg_pct": 3.9
+    },
+    {
+      "id": "TSM",
+      "name": "台積電 ADR",
+      "date": "2026-12-03",
+      "close": 376.05,
+      "chg_pct": 1.47
+    }
+  ],
+  "themes": [
+    {
+      "theme": "T4_HBM先進封裝",
+      "name": "HBM先進封裝",
+      "avg_chg_pct": -2.08
+    },
+    {
+      "theme": "T2_CPO光通訊",
+      "name": "CPO光通訊",
+      "avg_chg_pct": -2.37
+    },
+    {
+      "theme": "T1_AI伺服器CoWoS",
+      "name": "AI伺服器CoWoS",
+      "avg_chg_pct": -2.91
+    },
+    {
+      "theme": "T3_矽光子",
+      "name": "矽光子",
+      "avg_chg_pct": -3.51
+    },
+    {
+      "theme": "T5_散熱電源",
+      "name": "散熱電源",
+      "avg_chg_pct": -4.25
+    }
+  ],
+  "candidates": [
+    {
+      "stock_id": "6526",
+      "name": "達發",
+      "themes": [
+        "市場掃描"
+      ],
+      "tier": "嚴選",
+      "tier_note": null,
+      "close": 755.0,
+      "today_chg_pct": 3.28,
+      "chg_5d_pct": 16.87,
+      "score": 73,
+      "score_breakdown": {
+        "momentum": 25,
+        "chip": 25,
+        "tech": 23,
+        "theme": 0
+      },
+      "signals": {
+        "M1": "今日量大於 20 日均量 1.5 倍",
+        "M2": "今日量大於 5 日均量 1.3 倍",
+        "M3": "外資連續買超 3 日以上",
+        "M4": "投信 + 自營商買超近 3 日逐日增加",
+        "M6": "RSI 上穿 50 或大於 60"
+      },
+      "vol_vs_20d": 3.97,
+      "vol_vs_5d": 5.12,
+      "rsi14": 56.4,
+      "kd_cross": false,
+      "ma5": 712.6,
+      "ma20": 672.7,
+      "atr14": 54.43,
+      "high_60d": 885.0,
+      "institutional": {
+        "available": true,
+        "foreign_buy_days": 5,
+        "foreign_net_5d_lots": 879,
+        "sitc_net_5d_lots": 178,
+        "dealer_net_5d_lots": 104
+      },
+      "program_levels": {
+        "entry_low": 739.9,
+        "entry_high": 770.1,
+        "target1": 972.72,
+        "target_basis": "4倍ATR",
+        "stop_loss": 702.15,
+        "rr_ratio": 4.12
+      },
+      "related_news": [
+        "N33",
+        "N34"
+      ]
+    },
+    {
+      "stock_id": "4576",
+      "name": "大銀微系統",
+      "themes": [
+        "市場掃描"
+      ],
+      "tier": "嚴選",
+      "tier_note": null,
+      "close": 237.0,
+      "today_chg_pct": 3.95,
+      "chg_5d_pct": 36.21,
+      "score": 68,
+      "score_breakdown": {
+        "momentum": 20,
+        "chip": 25,
+        "tech": 23,
+        "theme": 0
+      },
+      "signals": {
+        "M1": "今日量大於 20 日均量 1.5 倍",
+        "M2": "今日量大於 5 日均量 1.3 倍",
+        "M3": "外資連續買超 3 日以上",
+        "M6": "RSI 上穿 50 或大於 60"
+      },
+      "vol_vs_20d": 5.47,
+      "vol_vs_5d": 3.36,
+      "rsi14": 66.3,
+      "kd_cross": false,
+      "ma5": 217.8,
+      "ma20": 188.4,
+      "atr14": 16.61,
+      "high_60d": 258.0,
+      "institutional": {
+        "available": true,
+        "foreign_buy_days": 11,
+        "foreign_net_5d_lots": 3938,
+        "sitc_net_5d_lots": 472,
+        "dealer_net_5d_lots": 265
+      },
+      "program_levels": {
+        "entry_low": 232.26,
+        "entry_high": 241.74,
+        "target1": 303.44,
+        "target_basis": "4倍ATR",
+        "stop_loss": 220.41,
+        "rr_ratio": 4.0
+      },
+      "related_news": [
+        "N35",
+        "N36",
+        "N37",
+        "N38"
+      ]
+    },
+    {
+      "stock_id": "6214",
+      "name": "精誠",
+      "themes": [
+        "市場掃描"
+      ],
+      "tier": "嚴選",
+      "tier_note": null,
+      "close": 188.5,
+      "today_chg_pct": 3.01,
+      "chg_5d_pct": 10.56,
+      "score": 66,
+      "score_breakdown": {
+        "momentum": 20,
+        "chip": 25,
+        "tech": 21,
+        "theme": 0
+      },
+      "signals": {
+        "M1": "今日量大於 20 日均量 1.5 倍",
+        "M2": "今日量大於 5 日均量 1.3 倍",
+        "M3": "外資連續買超 3 日以上",
+        "M4": "投信 + 自營商買超近 3 日逐日增加"
+      },
+      "vol_vs_20d": 3.05,
+      "vol_vs_5d": 5.87,
+      "rsi14": 50.8,
+      "kd_cross": false,
+      "ma5": 181.6,
+      "ma20": 178.75,
+      "atr14": 9.5,
+      "high_60d": 204.0,
+      "institutional": {
+        "available": true,
+        "foreign_buy_days": 5,
+        "foreign_net_5d_lots": 813,
+        "sitc_net_5d_lots": -278,
+        "dealer_net_5d_lots": 12
+      },
+      "program_levels": {
+        "entry_low": 184.73,
+        "entry_high": 192.27,
+        "target1": 226.5,
+        "target_basis": "4倍ATR",
+        "stop_loss": 176.96,
+        "rr_ratio": 3.29
+      },
+      "related_news": [
+        "N39",
+        "N40",
+        "N41"
+      ]
+    },
+    {
+      "stock_id": "6213",
+      "name": "聯茂",
+      "themes": [
+        "市場掃描"
+      ],
+      "tier": "嚴選",
+      "tier_note": null,
+      "close": 586.0,
+      "today_chg_pct": 3.35,
+      "chg_5d_pct": 40.87,
+      "score": 53,
+      "score_breakdown": {
+        "momentum": 20,
+        "chip": 10,
+        "tech": 23,
+        "theme": 0
+      },
+      "signals": {
+        "M1": "今日量大於 20 日均量 1.5 倍",
+        "M2": "今日量大於 5 日均量 1.3 倍",
+        "M4": "投信 + 自營商買超近 3 日逐日增加",
+        "M6": "RSI 上穿 50 或大於 60"
+      },
+      "vol_vs_20d": 2.65,
+      "vol_vs_5d": 1.77,
+      "rsi14": 61.2,
+      "kd_cross": false,
+      "ma5": 519.0,
+      "ma20": 472.3,
+      "atr14": 46.32,
+      "high_60d": 885.0,
+      "institutional": {
+        "available": true,
+        "foreign_buy_days": 2,
+        "foreign_net_5d_lots": 559,
+        "sitc_net_5d_lots": 342,
+        "dealer_net_5d_lots": 639
+      },
+      "program_levels": {
+        "entry_low": 574.28,
+        "entry_high": 597.72,
+        "target1": 885.0,
+        "target_basis": "60日高點",
+        "stop_loss": 544.98,
+        "rr_ratio": 7.29
+      },
+      "related_news": [
+        "N42",
+        "N43",
+        "N44",
+        "N45"
+      ]
+    },
+    {
+      "stock_id": "3029",
+      "name": "零壹",
+      "themes": [
+        "市場掃描"
+      ],
+      "tier": "嚴選",
+      "tier_note": null,
+      "close": 151.5,
+      "today_chg_pct": 9.78,
+      "chg_5d_pct": 35.27,
+      "score": 48,
+      "score_breakdown": {
+        "momentum": 20,
+        "chip": 5,
+        "tech": 23,
+        "theme": 0
+      },
+      "signals": {
+        "M1": "今日量大於 20 日均量 1.5 倍",
+        "M2": "今日量大於 5 日均量 1.3 倍",
+        "M4": "投信 + 自營商買超近 3 日逐日增加",
+        "M6": "RSI 上穿 50 或大於 60"
+      },
+      "vol_vs_20d": 2.82,
+      "vol_vs_5d": 2.95,
+      "rsi14": 63.0,
+      "kd_cross": false,
+      "ma5": 135.7,
+      "ma20": 123.53,
+      "atr14": 9.57,
+      "high_60d": 151.5,
+      "institutional": {
+        "available": true,
+        "foreign_buy_days": 1,
+        "foreign_net_5d_lots": 5325,
+        "sitc_net_5d_lots": 202,
+        "dealer_net_5d_lots": 329
+      },
+      "program_levels": {
+        "entry_low": 148.47,
+        "entry_high": 154.53,
+        "target1": 189.78,
+        "target_basis": "4倍ATR",
+        "stop_loss": 140.89,
+        "rr_ratio": 3.61
+      },
+      "related_news": [
+        "N46",
+        "N47",
+        "N48",
+        "N49"
+      ]
+    }
+  ],
+  "other_picks": [],
+  "watchlist": [
+    {
+      "stock_id": "4577",
+      "name": "達航科技",
+      "pick_rank": null,
+      "close": 100.0,
+      "today_chg_pct": 6.27,
+      "chg_5d_pct": 55.04,
+      "score": 24,
+      "score_breakdown": {
+        "momentum": 10,
+        "chip": 0,
+        "tech": 14,
+        "theme": 0
+      },
+      "signals": {
+        "M1": "今日量大於 20 日均量 1.5 倍",
+        "M2": "今日量大於 5 日均量 1.3 倍"
+      },
+      "vol_vs_20d": 2.16,
+      "vol_vs_5d": 9.6,
+      "rsi14": 38.9,
+      "kd_cross": false,
+      "ma5": 85.7,
+      "ma20": 97.85,
+      "atr14": 8.75,
+      "high_60d": 147.5,
+      "institutional": {
+        "available": true,
+        "foreign_buy_days": 0,
+        "foreign_net_5d_lots": -124,
+        "sitc_net_5d_lots": 0,
+        "dealer_net_5d_lots": 184
+      },
+      "program_levels": {
+        "entry_low": 98.0,
+        "entry_high": 102.0,
+        "target1": 147.5,
+        "target_basis": "60日高點",
+        "stop_loss": 96.87,
+        "rr_ratio": 15.18
+      },
+      "trend_ok": {
+        "T1": true,
+        "T2": false,
+        "T3": true
+      },
+      "not_selected_reasons": [
+        "MA5 沒有在 MA20 之上"
+      ],
+      "related_news": [
+        "N50",
+        "N51",
+        "N52"
+      ]
+    }
+  ],
+  "news": [
+    {
+      "id": "N1",
+      "category": "台股",
+      "title": "神盾擬收購創星電路設計95%股權 搶攻Memory Logic Die市場",
+      "summary": "神盾董事會決議以股份交換及現金收購創星電路設計約95%股權，換股基準日暫訂明年2月1日。 創星具記憶體控制器、高速介面與硬體安全設計能力，神盾將整合其技術與研發人才。 神盾擬以創星作為Memory Logic Die平台，布局AI、HPC、Chiplet及智慧記憶體市場。",
+      "time": "12/04 20:52"
+    },
+    {
+      "id": "N2",
+      "category": "台股",
+      "title": "台印度近60家觀光業者齊聚商談 攜手開拓印度來台新契機",
+      "summary": "",
+      "time": "12/04 20:44"
+    },
+    {
+      "id": "N3",
+      "category": "台股",
+      "title": "〈東典光電法說〉2027年毛利率拚續升達30％ 受惠AI資料中心需求量增、持續啟動擴產",
+      "summary": "東典光電前3季合併營收年增130%，EPS 0.61元，較去年同期由虧轉盈，創近6年新高。 受產品轉型高附加價值產品、出貨量年增4成帶動，前3季毛利率升至33.48%，創近5年高。 公司估2027年毛利率續拚30%以上，並擴增高階鍍膜與自動化設備，提升良率與接單能力。",
+      "time": "12/04 20:33"
+    },
+    {
+      "id": "N4",
+      "category": "台股",
+      "title": "鴻海承租鈺德桃園華亞廠房 擴大在台AI產能布局",
+      "summary": "",
+      "time": "12/04 20:17"
+    },
+    {
+      "id": "N5",
+      "category": "台股",
+      "title": "〈東典光電法說〉前3Q轉虧為盈 受惠光通訊及網通需求回升",
+      "summary": "東典光電前3季稅後純益2,126萬元、EPS 0.61元，較去年同期虧損7,386萬元由虧轉盈，創6年新高。 前3季營收2.72億元年增130.7%，受惠光通訊及網通需求回溫，Datacom、Telecom出貨量與單價同步成長。 宜蘭廠稼動率約70%，毛利率33.48%創近5年高；公司啟動產能升級。",
+      "time": "12/04 20:04"
+    },
+    {
+      "id": "N6",
+      "category": "台股",
+      "title": "護國群山加大全球布局 台積電、緯穎領軍對外投資逾23億美元",
+      "summary": "投審會今核准9件重大投資，僑外投資5件約604億7448萬元、對外投資4件約23億1269萬5039美元。 沃旭集團3案合計注資520億元居僑外投資首位；高通以約25億7450萬元併購見臻科技。 台積電斥資約18.8億美元與Sony在日本合資設廠；緯穎增資美國子公司2.5億美元擴AI伺服器。",
+      "time": "12/04 19:53"
+    },
+    {
+      "id": "N7",
+      "category": "台股",
+      "title": "〈航運指數〉海運淡季SCFI連2漲 業內料12月中旬起運價反彈",
+      "summary": "SCFI今續漲36.90點至3606.44點，周漲1.03%，連2漲。 遠東到歐洲、地中海運價續彈；美西、美東續跌，反映淡季。 貨攬業者估12月中旬起運價仍有反彈可能，關注農曆年前出貨與美中政策。",
+      "time": "12/04 19:52"
+    },
+    {
+      "id": "N8",
+      "category": "台股",
+      "title": "營收速報 - 宇瞻(8271)11月營收30.69億元年增率高達193.66％",
+      "summary": "",
+      "time": "12/04 19:51"
+    },
+    {
+      "id": "N9",
+      "category": "台股",
+      "title": "營收速報 - 台燿(6274)11月營收64.11億元年增率高達111.94％",
+      "summary": "",
+      "time": "12/04 19:51"
+    },
+    {
+      "id": "N10",
+      "category": "台股",
+      "title": "營收速報 - 鉅陞(5529)11月營收2.01億元年增率高達5180.6％",
+      "summary": "",
+      "time": "12/04 19:51"
+    },
+    {
+      "id": "N11",
+      "category": "台股",
+      "title": "營收速報 - 天鈺(4961)11月營收22.82億元年增率高達71.31％",
+      "summary": "",
+      "time": "12/04 19:51"
+    },
+    {
+      "id": "N12",
+      "category": "台股",
+      "title": "營收速報 - 新唐(4919)11月營收33.02億元年增率高達44％",
+      "summary": "",
+      "time": "12/04 19:51"
+    },
+    {
+      "id": "N13",
+      "category": "台股",
+      "title": "營收速報 - 營邦(3693)11月營收20.47億元年增率高達432.63％",
+      "summary": "",
+      "time": "12/04 19:51"
+    },
+    {
+      "id": "N14",
+      "category": "台股",
+      "title": "營收速報 - 貿聯-KY(3665)11月營收110.43億元年增率高達68.88％",
+      "summary": "",
+      "time": "12/04 19:51"
+    },
+    {
+      "id": "N15",
+      "category": "台股",
+      "title": "營收速報 - 景碩(3189)11月營收54.72億元年增率高達55.4％",
+      "summary": "",
+      "time": "12/04 19:51"
+    },
+    {
+      "id": "N16",
+      "category": "台股",
+      "title": "營收速報 - 大量(3167)11月營收14.28億元年增率高達190.96％",
+      "summary": "",
+      "time": "12/04 19:51"
+    },
+    {
+      "id": "N17",
+      "category": "台股",
+      "title": "營收速報 - 創見(2451)11月營收39.11億元年增率高達93.36％",
+      "summary": "",
+      "time": "12/04 19:51"
+    },
+    {
+      "id": "N18",
+      "category": "台股",
+      "title": "營收速報 - 倚天酷碁-創(2432)11月營收6.40億元年增率高達118.86％",
+      "summary": "",
+      "time": "12/04 19:51"
+    },
+    {
+      "id": "N19",
+      "category": "台股",
+      "title": "營收速報 - 建準(2421)11月營收20.76億元年增率高達35.33％",
+      "summary": "",
+      "time": "12/04 19:51"
+    },
+    {
+      "id": "N20",
+      "category": "台股",
+      "title": "營收速報 - 聯強(2347)11月營收527.82億元年增率高達27.02％",
+      "summary": "",
+      "time": "12/04 19:51"
+    },
+    {
+      "id": "N21",
+      "category": "台股",
+      "title": "營收速報 - 華邦電(2344)11月營收305.20億元年增率高達253.67％",
+      "summary": "",
+      "time": "12/04 19:51"
+    },
+    {
+      "id": "N22",
+      "category": "台股",
+      "title": "營收速報 - 國慶科技(1721)11月營收1.41億元年增率高達57.91％",
+      "summary": "",
+      "time": "12/04 19:51"
+    },
+    {
+      "id": "N23",
+      "category": "台股",
+      "title": "外資轉賣412億元 倒貨00406A達12萬張最高、調節金融及面板雙雄",
+      "summary": "台股今開高走低，終場重挫1,079點失守4萬1千點，三大法人合計賣超411.47億元。 外資賣超412.18億元，主賣主動中信台灣收益12.13萬張、第一金4.1萬張，台積電也遭賣超6,848張。 法人指台股短線震盪偏弱，後續觀察41,000點能否收復、電子權值股止穩及非農就業數據。",
+      "time": "12/04 19:47"
+    },
+    {
+      "id": "N24",
+      "category": "台股",
+      "title": "樺漢(6414)入股檳城PCB組裝廠因應客戶多地生產需求",
+      "summary": "",
+      "time": "12/04 19:30"
+    },
+    {
+      "id": "N25",
+      "category": "台股",
+      "title": "研調：人形機器人Q3出貨突破1.6萬台 服務型應用成主力前3季累計逾3.8萬台",
+      "summary": "",
+      "time": "12/04 19:23"
+    },
+    {
+      "id": "N26",
+      "category": "台股",
+      "title": "川普親赴動土！台積電2650億美元美國布局再推進 下一站瞄準德州",
+      "summary": "川普將出席台積電亞利桑那州鳳凰城園區第五期擴建動土典禮，凸顯美國推動先進半導體製造回流。 台積電美國總投資增至2,650億美元，亞利桑那州布局將涵蓋12座晶圓與先進封裝設施、1座研發中心。 台積電也評估擴張至德州，並與馬斯克談Terafab；魏哲家證實雙方正討論。",
+      "time": "12/04 19:13"
+    },
+    {
+      "id": "N27",
+      "category": "台股",
+      "title": "2026「畫家畫玉山」頒獎 匯聚全球藝術視野 共繪臺灣之美",
+      "summary": "",
+      "time": "12/04 19:06"
+    },
+    {
+      "id": "N28",
+      "category": "台股",
+      "title": "資安戒備！玉山金黃男州拋「AI+傳統」縱深防禦 台新銀林淑真籲防範合併假訊息",
+      "summary": "台新銀與新光銀明年1月1日合併，林淑真呼籲客戶認明官網公告，慎防釣魚連結與不明訊息。 黃男州稱資安已成「AI矛與盾」攻防，玉山採AI工具與傳統機制並行、縱深防禦。 他支持資安上升董事會層級與透明通報，提醒Android用戶勿點不明連結、下載按鈕。",
+      "time": "12/04 18:57"
+    },
+    {
+      "id": "N29",
+      "category": "台股",
+      "title": "台翰明年營收估雙位數成長 低軌衛星等新業務放量",
+      "summary": "台翰指網通、家電、無人機與電競周邊放量，加上低軌衛星業務加入，明年營收可望雙位數成長。 已進入美系低軌衛星客戶供應商名單，地面接收器模具完成，產品預計2027年Q1亮相。 消費性電子營收比重2026年升至34%，菲律賓廠吹風機量產，助優化營收結構。",
+      "time": "12/04 18:47"
+    },
+    {
+      "id": "N30",
+      "category": "台股",
+      "title": "貿聯11月營收110.4億元、年增近69%連兩月突破百億元",
+      "summary": "",
+      "time": "12/04 18:30"
+    },
+    {
+      "id": "N31",
+      "category": "盤勢",
+      "title": "台股跌 1,079.63 點，收 40,963.46 點，三大法人賣超 411.47 億元",
+      "summary": "",
+      "time": "12/04 15:12"
+    },
+    {
+      "id": "N32",
+      "category": "盤勢",
+      "title": "〈台股盤前要聞〉黃仁勳出席參院聽證會、南亞科11月營收473億元續創單月新高",
+      "summary": "",
+      "time": "12/04 05:10"
+    },
+    {
+      "id": "N33",
+      "category": "個股",
+      "title": "6526 達發- 我們之間沒有愛！黃仁勳認與黃樂「只是跑友」 - 股市爆料同學會",
+      "summary": "",
+      "time": ""
+    },
+    {
+      "id": "N34",
+      "category": "個股",
+      "title": "【10:00 即時新聞】達發(6526)亮燈漲停，AI光通訊題材成盤中焦點",
+      "summary": "",
+      "time": ""
+    },
+    {
+      "id": "N35",
+      "category": "個股",
+      "title": "機器人比台股還抗震！大銀微系統連5漲 精密傳動吸引目光",
+      "summary": "",
+      "time": ""
+    },
+    {
+      "id": "N36",
+      "category": "個股",
+      "title": "大銀微系統明年營運續強；切入美系重量級設備廠",
+      "summary": "",
+      "time": ""
+    },
+    {
+      "id": "N37",
+      "category": "個股",
+      "title": "盤中速報 - 大銀微系統(4576)股價拉至漲停，漲停價250.5元，成交3,992張",
+      "summary": "",
+      "time": ""
+    },
+    {
+      "id": "N38",
+      "category": "個股",
+      "title": "【10:04 即時新聞】大銀微系統(4576)亮燈漲停，機器人題材買盤延續",
+      "summary": "",
+      "time": ""
+    },
+    {
+      "id": "N39",
+      "category": "個股",
+      "title": "焦點股》精誠：軟體股逾10檔亮燈 股價高檔震盪",
+      "summary": "",
+      "time": ""
+    },
+    {
+      "id": "N40",
+      "category": "個股",
+      "title": "盤中速報 - 精誠(6214)股價拉至漲停，漲停價201.0元，成交1,262張",
+      "summary": "",
+      "time": ""
+    },
+    {
+      "id": "N41",
+      "category": "個股",
+      "title": "【10:34 即時新聞】精誠(6214)亮燈漲停，資安與數位轉型買盤延續",
+      "summary": "",
+      "time": ""
+    },
+    {
+      "id": "N42",
+      "category": "個股",
+      "title": "5檔重量級ETF換股出爐！0050一進一出刪京元電、0052二進一出0056五進五出納聯茂、踢日月光、聯發科",
+      "summary": "",
+      "time": ""
+    },
+    {
+      "id": "N43",
+      "category": "個股",
+      "title": "6213 聯茂- 11月營收：台光電、華邦電創新高，聯亞年增202% - 股市爆料同學會",
+      "summary": "",
+      "time": ""
+    },
+    {
+      "id": "N44",
+      "category": "個股",
+      "title": "0056換股！增刪各5檔 聯茂入列、聯發科剔除",
+      "summary": "",
+      "time": ""
+    },
+    {
+      "id": "N45",
+      "category": "個股",
+      "title": "飆股聯茂有危險了！最快12/8「抓去關」",
+      "summary": "",
+      "time": ""
+    },
+    {
+      "id": "N46",
+      "category": "個股",
+      "title": "【最新消息】AI威脅現行加密，零壹、中華資安等3檔資安股逆勢抗跌-起漲K線",
+      "summary": "",
+      "time": ""
+    },
+    {
+      "id": "N47",
+      "category": "個股",
+      "title": "3029 零壹- 12/04漲停速報｜資安股全面噴出後量子密碼成新主線- 股市爆料同學會",
+      "summary": "",
+      "time": ""
+    },
+    {
+      "id": "N48",
+      "category": "個股",
+      "title": "3029 零壹- 12/4(五) 外資 - 股市爆料同學會",
+      "summary": "",
+      "time": ""
+    },
+    {
+      "id": "N49",
+      "category": "個股",
+      "title": "今日漲停股｜台股開高走低重挫逾千點，資安軟體與電子代工逆勢突圍，金寶、零壹、康霈齊亮燈 1204",
+      "summary": "",
+      "time": ""
+    },
+    {
+      "id": "N50",
+      "category": "個股",
+      "title": "達航科技Q4營運估續揚；明年新產能增添動能",
+      "summary": "",
+      "time": ""
+    },
+    {
+      "id": "N51",
+      "category": "個股",
+      "title": "【09:07 即時新聞】達航科技(4577)亮燈漲停，市場聚焦短線轉強與營收成長",
+      "summary": "",
+      "time": ""
+    },
+    {
+      "id": "N52",
+      "category": "個股",
+      "title": "盤中速報 - 達航科技(4577)股價拉至漲停，漲停價103.5元，成交387張",
+      "summary": "",
+      "time": ""
+    }
+  ],
+  "missing": {
+    "missing_price": [],
+    "missing_inst": [],
+    "notes": [],
+    "checks": []
+  }
+}
