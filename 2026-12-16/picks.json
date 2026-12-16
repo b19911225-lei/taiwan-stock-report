@@ -1,11 +1,11 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T14:42:28+08:00",
+  "generated_at": "2026-12-17T03:43:24+08:00",
   "market": {
     "close": 36866.52,
     "chg": 764.46,
     "chg_pct": 2.12,
-    "money_100m": null,
+    "money_100m": 8955.0,
     "breadth": {
       "up": 715,
       "limit_up": 30,
@@ -19,38 +19,42 @@
         "name": "台積電",
         "close": 2020.0,
         "chg_pct": 1.0,
-        "value_100m": 718.97
+        "value_100m": 821.6
       },
       {
         "stock_id": "2454",
         "name": "聯發科",
         "close": 3510.0,
         "chg_pct": 4.62,
-        "value_100m": 416.25
+        "value_100m": 448.49
       },
       {
         "stock_id": "3661",
         "name": "世芯-KY",
         "close": 4495.0,
         "chg_pct": 9.9,
-        "value_100m": 267.27
+        "value_100m": 289.76
       },
       {
         "stock_id": "3037",
         "name": "欣興",
         "close": 597.0,
         "chg_pct": 5.85,
-        "value_100m": 243.11
+        "value_100m": 247.41
       },
       {
         "stock_id": "3443",
         "name": "創意",
         "close": 6605.0,
         "chg_pct": 9.99,
-        "value_100m": 211.34
+        "value_100m": 222.41
       }
     ],
-    "institutional_100m": null
+    "institutional_100m": {
+      "foreign": 0.56,
+      "sitc": 11.82,
+      "dealer": 33.75
+    }
   },
   "us_markets": [
     {
@@ -91,145 +95,381 @@
   ],
   "themes": [
     {
-      "theme": "T1_AI伺服器CoWoS",
-      "name": "AI伺服器CoWoS",
-      "avg_chg_pct": null
-    },
-    {
       "theme": "T2_CPO光通訊",
       "name": "CPO光通訊",
-      "avg_chg_pct": null
-    },
-    {
-      "theme": "T3_矽光子",
-      "name": "矽光子",
-      "avg_chg_pct": null
+      "avg_chg_pct": 5.98
     },
     {
       "theme": "T4_HBM先進封裝",
       "name": "HBM先進封裝",
-      "avg_chg_pct": null
+      "avg_chg_pct": 5.69
     },
     {
       "theme": "T5_散熱電源",
       "name": "散熱電源",
-      "avg_chg_pct": null
+      "avg_chg_pct": 5.29
+    },
+    {
+      "theme": "T1_AI伺服器CoWoS",
+      "name": "AI伺服器CoWoS",
+      "avg_chg_pct": 4.79
+    },
+    {
+      "theme": "T3_矽光子",
+      "name": "矽光子",
+      "avg_chg_pct": 3.92
     }
   ],
-  "picks": [],
-  "debate_ids": [],
+  "picks": [
+    {
+      "stock_id": "3490",
+      "name": "單井",
+      "themes": [
+        "CPO光通訊"
+      ],
+      "close": 29.35,
+      "today_chg": 5.01,
+      "chg_5d": 5.96,
+      "score": 65,
+      "score_breakdown": {
+        "momentum": 15,
+        "chip": 5,
+        "tech": 25,
+        "theme": 20
+      },
+      "signals": [
+        "M2",
+        "M5",
+        "M6"
+      ],
+      "momentum_count": 3,
+      "vol_vs_20d": 1.04,
+      "vol_vs_5d": 1.87,
+      "inst_available": true,
+      "foreign_buy_days": 1,
+      "foreign_net_5d_lots": 153,
+      "sitc_net_5d_lots": 0,
+      "dealer_net_5d_lots": 0,
+      "rsi14": 64.5,
+      "kd_cross": true,
+      "ma5": 28.54,
+      "ma20": 27.0,
+      "atr": 1.58,
+      "high_60d": 51.4,
+      "targets": {
+        "entry_low": 28.76,
+        "entry_high": 29.94,
+        "target1": 51.4,
+        "target_basis": "60日高點",
+        "stop_loss": 27.3,
+        "rr_ratio": 10.73
+      },
+      "tier": "A",
+      "tier_label": "嚴選",
+      "tier_note": null,
+      "related_news": []
+    },
+    {
+      "stock_id": "3443",
+      "name": "創意",
+      "themes": [
+        "AI伺服器CoWoS",
+        "CPO光通訊",
+        "HBM先進封裝"
+      ],
+      "close": 6605.0,
+      "today_chg": 9.99,
+      "chg_5d": -1.34,
+      "score": 58,
+      "score_breakdown": {
+        "momentum": 15,
+        "chip": 0,
+        "tech": 23,
+        "theme": 20
+      },
+      "signals": [
+        "M2",
+        "M4",
+        "M6"
+      ],
+      "momentum_count": 3,
+      "vol_vs_20d": 1.44,
+      "vol_vs_5d": 1.57,
+      "inst_available": true,
+      "foreign_buy_days": 0,
+      "foreign_net_5d_lots": 56,
+      "sitc_net_5d_lots": 422,
+      "dealer_net_5d_lots": -206,
+      "rsi14": 65.0,
+      "kd_cross": false,
+      "ma5": 6216.0,
+      "ma20": 5990.0,
+      "atr": 609.29,
+      "high_60d": 8750.0,
+      "targets": {
+        "entry_low": 6472.9,
+        "entry_high": 6737.1,
+        "target1": 9042.16,
+        "target_basis": "4倍ATR",
+        "stop_loss": 6142.65,
+        "rr_ratio": 5.27
+      },
+      "tier": "A",
+      "tier_label": "嚴選",
+      "tier_note": null,
+      "related_news": [
+        "N38",
+        "N39",
+        "N40",
+        "N41",
+        "N48"
+      ]
+    },
+    {
+      "stock_id": "3035",
+      "name": "智原",
+      "themes": [
+        "市場掃描"
+      ],
+      "close": 185.0,
+      "today_chg": 9.79,
+      "chg_5d": 5.41,
+      "score": 48,
+      "score_breakdown": {
+        "momentum": 20,
+        "chip": 5,
+        "tech": 23,
+        "theme": 0
+      },
+      "signals": [
+        "M1",
+        "M2",
+        "M4",
+        "M5"
+      ],
+      "momentum_count": 4,
+      "vol_vs_20d": 2.38,
+      "vol_vs_5d": 4.07,
+      "inst_available": true,
+      "foreign_buy_days": 1,
+      "foreign_net_5d_lots": 5143,
+      "sitc_net_5d_lots": -4,
+      "dealer_net_5d_lots": 107,
+      "rsi14": 56.1,
+      "kd_cross": true,
+      "ma5": 176.3,
+      "ma20": 174.38,
+      "atr": 13.32,
+      "high_60d": 231.5,
+      "targets": {
+        "entry_low": 181.3,
+        "entry_high": 188.7,
+        "target1": 238.28,
+        "target_basis": "4倍ATR",
+        "stop_loss": 172.64,
+        "rr_ratio": 4.31
+      },
+      "tier": "A",
+      "tier_label": "嚴選",
+      "tier_note": null,
+      "related_news": [
+        "N42",
+        "N43",
+        "N44",
+        "N45"
+      ]
+    },
+    {
+      "stock_id": "3661",
+      "name": "世芯-KY",
+      "themes": [
+        "市場掃描"
+      ],
+      "close": 4495.0,
+      "today_chg": 9.9,
+      "chg_5d": 10.99,
+      "score": 45,
+      "score_breakdown": {
+        "momentum": 20,
+        "chip": 0,
+        "tech": 25,
+        "theme": 0
+      },
+      "signals": [
+        "M1",
+        "M2",
+        "M5",
+        "M6"
+      ],
+      "momentum_count": 4,
+      "vol_vs_20d": 1.75,
+      "vol_vs_5d": 1.92,
+      "inst_available": true,
+      "foreign_buy_days": 0,
+      "foreign_net_5d_lots": 817,
+      "sitc_net_5d_lots": 382,
+      "dealer_net_5d_lots": 83,
+      "rsi14": 63.1,
+      "kd_cross": true,
+      "ma5": 4110.0,
+      "ma20": 3930.75,
+      "atr": 362.86,
+      "high_60d": 4570.0,
+      "targets": {
+        "entry_low": 4405.1,
+        "entry_high": 4584.9,
+        "target1": 5946.44,
+        "target_basis": "4倍ATR",
+        "stop_loss": 4180.35,
+        "rr_ratio": 4.61
+      },
+      "tier": "A",
+      "tier_label": "嚴選",
+      "tier_note": null,
+      "related_news": [
+        "N38",
+        "N39",
+        "N46",
+        "N47",
+        "N48"
+      ]
+    },
+    {
+      "stock_id": "6285",
+      "name": "啟碁",
+      "themes": [
+        "市場掃描"
+      ],
+      "close": 232.5,
+      "today_chg": 9.93,
+      "chg_5d": 17.72,
+      "score": 45,
+      "score_breakdown": {
+        "momentum": 20,
+        "chip": 0,
+        "tech": 25,
+        "theme": 0
+      },
+      "signals": [
+        "M1",
+        "M2",
+        "M5",
+        "M6"
+      ],
+      "momentum_count": 4,
+      "vol_vs_20d": 1.58,
+      "vol_vs_5d": 2.14,
+      "inst_available": true,
+      "foreign_buy_days": 0,
+      "foreign_net_5d_lots": -1993,
+      "sitc_net_5d_lots": 11506,
+      "dealer_net_5d_lots": 1380,
+      "rsi14": 64.7,
+      "kd_cross": true,
+      "ma5": 211.5,
+      "ma20": 201.22,
+      "atr": 17.64,
+      "high_60d": 270.0,
+      "targets": {
+        "entry_low": 227.85,
+        "entry_high": 237.15,
+        "target1": 303.06,
+        "target_basis": "4倍ATR",
+        "stop_loss": 216.22,
+        "rr_ratio": 4.34
+      },
+      "tier": "A",
+      "tier_label": "嚴選",
+      "tier_note": null,
+      "related_news": [
+        "N49",
+        "N50",
+        "N51",
+        "N52"
+      ]
+    }
+  ],
+  "debate_ids": [
+    "3490",
+    "3443",
+    "3035",
+    "3661",
+    "6285"
+  ],
   "watchlist": [
     {
       "stock_id": "4577",
       "name": "達航科技",
       "pick_rank": null,
-      "unavailable": "沒有 2026-12-16 的價格資料",
-      "related_news": [
-        "N35"
-      ]
+      "close": 88.0,
+      "today_chg": -8.52,
+      "chg_5d": -7.17,
+      "score": 24,
+      "score_breakdown": {
+        "momentum": 10,
+        "chip": 0,
+        "tech": 14,
+        "theme": 0
+      },
+      "signals": [
+        "M1",
+        "M2"
+      ],
+      "momentum_count": 2,
+      "vol_vs_20d": 2.3,
+      "vol_vs_5d": 7.9,
+      "inst_available": true,
+      "foreign_buy_days": 0,
+      "foreign_net_5d_lots": -350,
+      "sitc_net_5d_lots": 0,
+      "dealer_net_5d_lots": -30,
+      "rsi14": 60.0,
+      "kd_cross": false,
+      "ma5": 95.36,
+      "ma20": 86.55,
+      "atr": 8.31,
+      "high_60d": 147.5,
+      "trend": {
+        "T1": true,
+        "T2": true,
+        "T3": false
+      },
+      "fail_reasons": [
+        "今日跌幅超過 3%",
+        "收盤沒有比前一日高"
+      ],
+      "targets": {
+        "entry_low": 86.24,
+        "entry_high": 89.76,
+        "target1": 147.5,
+        "target_basis": "60日高點",
+        "stop_loss": 85.36,
+        "rr_ratio": 22.54
+      },
+      "related_news": []
     }
   ],
   "stats": {
     "universe": 81,
-    "fetched": 0,
+    "fetched": 81,
     "scan_added": 30,
-    "prefilter_passed": 0,
-    "scored_passed": 0,
-    "rr_ok": 0
+    "prefilter_passed": 13,
+    "scored_passed": 9,
+    "rr_ok": 8
   },
-  "incomplete": [
-    "81/81 檔沒有今日價格"
-  ],
-  "exclude_counts": {},
+  "incomplete": [],
+  "exclude_counts": {
+    "趨勢不符": 38,
+    "X2": 22,
+    "動能不足": 4,
+    "X3": 4,
+    "X5": 3,
+    "X1": 1
+  },
   "quality": {
-    "missing_price": [
-      "1303",
-      "1514",
-      "1802",
-      "2049",
-      "2059",
-      "2303",
-      "2308",
-      "2313",
-      "2317",
-      "2327",
-      "2330",
-      "2338",
-      "2344",
-      "2345",
-      "2356",
-      "2368",
-      "2376",
-      "2377",
-      "2379",
-      "2382",
-      "2383",
-      "2395",
-      "2408",
-      "2409",
-      "2412",
-      "2449",
-      "2454",
-      "2455",
-      "2464",
-      "2471",
-      "2492",
-      "2881",
-      "2882",
-      "2883",
-      "2887",
-      "2891",
-      "3008",
-      "3014",
-      "3017",
-      "3026",
-      "3034",
-      "3035",
-      "3037",
-      "3081",
-      "3105",
-      "3167",
-      "3189",
-      "3231",
-      "3443",
-      "3450",
-      "3481",
-      "3490",
-      "3491",
-      "3508",
-      "3653",
-      "3661",
-      "3665",
-      "3706",
-      "3711",
-      "3715",
-      "4577",
-      "4958",
-      "4966",
-      "4968",
-      "4977",
-      "5483",
-      "6147",
-      "6230",
-      "6271",
-      "6274",
-      "6285",
-      "6415",
-      "6533",
-      "6669",
-      "6770",
-      "6805",
-      "7769",
-      "8046",
-      "8150",
-      "8299",
-      "8996"
-    ],
+    "missing_price": [],
     "missing_inst": [],
-    "notes": [
-      "資料不完整：81/81 檔沒有今日價格。晚上的備援會在資料齊全後補發完整版",
-      "整體三大法人買賣超還沒有 2026-12-16 的資料"
-    ],
+    "notes": [],
     "checks": []
   },
   "performance": {
@@ -237,11 +477,11 @@
     "days_with_history": 20,
     "total": 69,
     "hit": 2,
-    "stopped": 52,
-    "holding": 15,
+    "stopped": 54,
+    "holding": 13,
     "no_data": 0,
-    "win_rate_pct": 3.7,
-    "avg_return_pct": -4.27,
+    "win_rate_pct": 3.6,
+    "avg_return_pct": -3.87,
     "items": [
       {
         "stock_id": "7765",
@@ -251,7 +491,7 @@
         "stop_loss": 431.52,
         "status": "持有中",
         "exit": null,
-        "return_pct": 0.0
+        "return_pct": -0.65
       },
       {
         "stock_id": "6416",
@@ -259,9 +499,10 @@
         "entry": 146.0,
         "target1": 191.16,
         "stop_loss": 135.78,
-        "status": "持有中",
-        "exit": null,
-        "return_pct": 0.0
+        "status": "停損",
+        "exit": 135.78,
+        "exit_date": "2026-12-16",
+        "return_pct": -7.0
       },
       {
         "stock_id": "7750",
@@ -271,7 +512,7 @@
         "stop_loss": 1241.55,
         "status": "持有中",
         "exit": null,
-        "return_pct": 0.0
+        "return_pct": 5.99
       },
       {
         "stock_id": "6614",
@@ -281,7 +522,7 @@
         "stop_loss": 62.77,
         "status": "持有中",
         "exit": null,
-        "return_pct": 0.0
+        "return_pct": 9.93
       },
       {
         "stock_id": "5203",
@@ -291,7 +532,7 @@
         "stop_loss": 61.75,
         "status": "持有中",
         "exit": null,
-        "return_pct": 0.0
+        "return_pct": -1.66
       },
       {
         "stock_id": "1477",
@@ -301,7 +542,7 @@
         "stop_loss": 254.82,
         "status": "持有中",
         "exit": null,
-        "return_pct": -2.74
+        "return_pct": 0.73
       },
       {
         "stock_id": "1476",
@@ -311,7 +552,7 @@
         "stop_loss": 373.39,
         "status": "持有中",
         "exit": null,
-        "return_pct": -6.1
+        "return_pct": -3.74
       },
       {
         "stock_id": "2395",
@@ -321,7 +562,7 @@
         "stop_loss": 608.22,
         "status": "持有中",
         "exit": null,
-        "return_pct": 0.92
+        "return_pct": 5.05
       },
       {
         "stock_id": "3704",
@@ -331,7 +572,7 @@
         "stop_loss": 37.66,
         "status": "持有中",
         "exit": null,
-        "return_pct": 6.67
+        "return_pct": 10.0
       },
       {
         "stock_id": "6446",
@@ -482,9 +723,10 @@
         "entry": 223.0,
         "target1": 288.16,
         "stop_loss": 207.39,
-        "status": "持有中",
-        "exit": null,
-        "return_pct": -2.69
+        "status": "停損",
+        "exit": 207.39,
+        "exit_date": "2026-12-16",
+        "return_pct": -7.0
       },
       {
         "stock_id": "2464",
@@ -560,7 +802,7 @@
         "stop_loss": 133.45,
         "status": "持有中",
         "exit": null,
-        "return_pct": 3.14
+        "return_pct": 11.15
       },
       {
         "stock_id": "2412",
@@ -581,7 +823,7 @@
         "stop_loss": 179.49,
         "status": "持有中",
         "exit": null,
-        "return_pct": 0.0
+        "return_pct": -1.55
       },
       {
         "stock_id": "2610",
@@ -613,7 +855,7 @@
         "stop_loss": 191.58,
         "status": "持有中",
         "exit": null,
-        "return_pct": -1.7
+        "return_pct": 0.73
       },
       {
         "stock_id": "2618",
@@ -700,7 +942,7 @@
         "stop_loss": 357.58,
         "status": "持有中",
         "exit": null,
-        "return_pct": -1.95
+        "return_pct": 0.52
       },
       {
         "stock_id": "9933",
@@ -919,7 +1161,7 @@
         "stop_loss": 156.12,
         "status": "持有中",
         "exit": null,
-        "return_pct": 6.48
+        "return_pct": 7.1
       },
       {
         "stock_id": "2466",
@@ -992,471 +1234,412 @@
   "news": [
     {
       "id": "N1",
-      "source_id": "6695037",
-      "title": "去年初才買1269萬盎司！「白銀黑暗騎士」貝特曼：若跌至「這價位」 將再加碼200盎司",
-      "summary": "Fed鷹派推升美債殖利率、美元走強，黃金與白銀承壓；金價約3690美元、銀價跌破43美元 Entrata創辦人David Bateman稱若銀價跌至36美元，將賣SPCX、買進2百萬盎司，交易約7200萬美元 瑞銀看好Fed接近峰值後金銀回溫；花旗估明年1月商品指數調倉將買進約31億美元白銀期貨",
-      "time": "12/16 14:40",
-      "url": "https://news.cnyes.com/news/id/6695037",
+      "source_id": "6696000",
+      "title": "鴻海砸6億歐元攜手波蘭打造電動車！首輛車拚2029年底出廠",
+      "summary": "鴻海與波蘭國營EMP簽合資協議，出資6億歐元取得EMP Auto 32.6%股權，波方持67.4%。 波蘭南部雅沃日諾將設廠，首期年產能約12萬輛，預計2027年春動工、2029年底首車下線。 鴻海供技術、波方負責品牌與歐洲銷售；供應商目標在整體計畫占比至少70%。",
+      "time": "12/17 03:30",
+      "url": "https://news.cnyes.com/news/id/6696000",
+      "category": "台股",
+      "stocks": [
+        "2317"
+      ]
+    },
+    {
+      "id": "N2",
+      "source_id": "6696003",
+      "title": "盤中速報 - 賽默飛世爾(TMO-US)大漲5.04%，報696.05美元",
+      "summary": "",
+      "time": "12/17 03:25",
+      "url": "https://news.cnyes.com/news/id/6696003",
       "category": "國際",
       "stocks": []
     },
     {
-      "id": "N2",
-      "source_id": "6695062",
-      "title": "防堵網銀盜轉！永豐銀推跨裝置FIDO驗證 網銀非約轉構築三重防詐網",
-      "summary": "",
-      "time": "12/16 14:31",
-      "url": "https://news.cnyes.com/news/id/6695062",
-      "category": "台股",
-      "stocks": []
-    },
-    {
       "id": "N3",
-      "source_id": "6695061",
-      "title": "〈房產〉低總價仍是房市交易王道 今年來台中逾80%交易在2000萬元以下",
-      "summary": "台中市1-10月房市受信用管制影響，4000萬元以上產品平均單價年減21.3%，跌幅最深。 3500萬至4000萬元產品平均單價每坪49.7萬元、年增8%，漲幅居各總價帶之冠。 台灣央行規定一旦鑑價或成交價達豪宅線即受限貸款，高資產買盤轉向門檻以下，低總價仍為市場主流。",
-      "time": "12/16 14:23",
-      "url": "https://news.cnyes.com/news/id/6695061",
-      "category": "台股",
+      "source_id": "6696002",
+      "title": "盤中速報 - 超捷國際(MCHP-US)大漲5.03%，報59.62美元",
+      "summary": "",
+      "time": "12/17 03:25",
+      "url": "https://news.cnyes.com/news/id/6696002",
+      "category": "國際",
       "stocks": []
     },
     {
       "id": "N4",
-      "source_id": "6695055",
-      "title": "習近平呼籲美國盟友 協助制定全球人工智慧規則",
-      "summary": "G20峰會閉幕，習近平推動北京主導全球AI規則，並邀各國加入「世界人工智慧合作組織」(WAICO)。 習近平稱AI與超級智慧須「以人為本、持續進步、用於向善」，且中美已建立AI對話機制。 川普表示與習近平討論AI安全護欄，稱可能合作；但美方反對以「全球主義體制」限制AI發展。",
-      "time": "12/16 14:10",
-      "url": "https://news.cnyes.com/news/id/6695055",
+      "source_id": "6696001",
+      "title": "盤中速報 - 艾默生電氣(EMR-US)大漲5.04%，報157.9美元",
+      "summary": "",
+      "time": "12/17 03:21",
+      "url": "https://news.cnyes.com/news/id/6696001",
       "category": "國際",
       "stocks": []
     },
     {
       "id": "N5",
-      "source_id": "6695058",
-      "title": "〈房產〉捷運信義安和站聯開案「首泰信義」改寫全台最高單價捷運共構宅",
-      "summary": "信義安和站共構豪宅「首泰信義」次頂樓戶10月無貸款成交，總價3.16億元、每坪237萬元，創社區新高 該案為今年台北豪宅交易第6名，也是目前台灣最高價捷運共構宅；22樓以上戶別皆站上200萬元 台北今年豪宅前4名單價皆破250萬元，市場受AI、半導體帶動資金轉進不動產，呈現價量回穩",
-      "time": "12/16 14:06",
-      "url": "https://news.cnyes.com/news/id/6695058",
-      "category": "台股",
+      "source_id": "6695512",
+      "title": "兩黨夾擊盧特尼克！共和黨批處處撇責 民主黨：恐不只丟官",
+      "summary": "盧特尼克周四赴參院作證，共和黨參議員提里斯批評他一再撇清責任。 民主黨參議員華納稱，後果可能不只是丟官，目前不知是否涉及刑事違法。 盧特尼克為商務部出口管制辯護，12 月初曾在 X 嗆「17 日見！放馬過來！」。",
+      "time": "12/17 03:10",
+      "url": "https://news.cnyes.com/news/id/6695512",
+      "category": "國際",
       "stocks": []
     },
     {
       "id": "N6",
-      "source_id": "6694929",
-      "title": "AI行情疑慮升溫、外資賣台股逾3兆元 台灣央行陷升息兩難",
-      "summary": "外資今年拋售台股逾3兆元，新台幣貶破33元，央行本周四理監事會議面臨升息支撐匯價或按兵不動兩難。 彭博調查29位經濟學家，18人預測央行升息半碼至2.125%，11人估利率不變；台美利差仍壓抑新台幣需求。 央行已賣美元支撐匯價，但外資賣股匯出壓力未歇；若升息恐壓低台股估值、加速外資撤出。",
-      "time": "12/16 14:00",
-      "url": "https://news.cnyes.com/news/id/6694929",
-      "category": "台股",
+      "source_id": "6695994",
+      "title": "盤中速報 - 恩智浦半導體(NXPI-US)大漲5.1%，報253.99美元",
+      "summary": "",
+      "time": "12/17 03:04",
+      "url": "https://news.cnyes.com/news/id/6695994",
+      "category": "國際",
       "stocks": []
     },
     {
       "id": "N7",
-      "source_id": "6694946",
-      "title": "人類員工僅5300人！Anthropic揭露內部AI智能體達4.3萬個 規模懸殊達8倍",
-      "summary": "Anthropic週二公布就業報告，截至今年10月內部約有4.3萬個AI智能體，遠超5300名員工。 3月至10月間，智能體處理複雜開放性工作的比例由5%升至41%，智能體團隊效率大幅提升。 報告也示警過度官僚化：曾有團隊一天向其他智能體請求許可達61435次，監督需求正下降。",
-      "time": "12/16 13:50",
-      "url": "https://news.cnyes.com/news/id/6694946",
+      "source_id": "6695993",
+      "title": "盤中速報 - 德州儀器(TXN-US)大漲5.02%，報272.04美元",
+      "summary": "",
+      "time": "12/17 03:04",
+      "url": "https://news.cnyes.com/news/id/6695993",
       "category": "國際",
       "stocks": []
     },
     {
       "id": "N8",
-      "source_id": "6695054",
-      "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國",
-      "summary": "川普與習近平結束今年第4次會晤後，雙方同意在晶片領域展開合作，實現互利共贏。 川普稱美國願向中國出口更多晶片，但中方未說明類型；輝達最高階晶片仍受美國出口管制。 美國國會推動新一輪出口管制法案，擬納入NDAA並在12月18日休會前通過；中方未提及貿易休兵延長。",
-      "time": "12/16 13:49",
-      "url": "https://news.cnyes.com/news/id/6695054",
+      "source_id": "6695992",
+      "title": "盤中速報 - 亞德諾(ADI-US)大漲5.03%，報339.46美元",
+      "summary": "",
+      "time": "12/17 03:04",
+      "url": "https://news.cnyes.com/news/id/6695992",
       "category": "國際",
       "stocks": []
     },
     {
       "id": "N9",
-      "source_id": "6695038",
-      "title": "愛立信看6G網路2030商轉 基地台升級感知功能搶攻國防、自駕商機",
-      "summary": "愛立信估全球首批商用6G網路2030年推出，6G規格將於2028年底底定、2029年確認。 ISAC可讓既有基地台升級雷達感知，應用於國防、防無人機、自駕車與智慧交通。 愛立信稱導入6G多數僅需軟體升級；報告估2032年6G用戶逾5.9億、覆蓋全球20%人口。",
-      "time": "12/16 12:57",
-      "url": "https://news.cnyes.com/news/id/6695038",
-      "category": "台股",
+      "source_id": "6695991",
+      "title": "盤中速報 - 和康電訊(MTSI-US)大漲5.03%，報243美元",
+      "summary": "",
+      "time": "12/17 03:02",
+      "url": "https://news.cnyes.com/news/id/6695991",
+      "category": "國際",
       "stocks": []
     },
     {
       "id": "N10",
-      "source_id": "6695029",
-      "title": "美銀12月調查：全球基金經理人逆勢增配股票 AI泡沫成頭號尾部風險",
-      "summary": "56%基金經理預期未來半年至少一家超大規模雲端商將削減AI資本支出，較10月30%明顯升高 12月受訪者股票淨超配升至51%，偏好美股與新興市場；全球半導體股最擁擠交易占比降至24%，美元做多登頂 基金經理現金部位降至3.5%觸發美銀賣出訊號，Michael Hartnett稱風險資產調整恐未結束",
-      "time": "12/16 12:52",
-      "url": "https://news.cnyes.com/news/id/6695029",
+      "source_id": "6695980",
+      "title": "蘋果Vision Pro上市不到3年怎麼了？全美269家門市僅3家可預約取貨！",
+      "summary": "蘋果縮減 Vision Pro 銷售，全美269家直營店僅3家可線上訂購到店取貨，最快要等到2027年2月。 多家門市數月賣不出一台，蘋果又取消AI生成3D物件與自製遊戲等計畫，並裁減部分軟體團隊。 蘋果研發重心轉向智慧眼鏡與 Siri AI。",
+      "time": "12/17 03:00",
+      "url": "https://news.cnyes.com/news/id/6695980",
       "category": "國際",
       "stocks": []
     },
     {
       "id": "N11",
-      "source_id": "6695034",
-      "title": "華航拿下飛安最高評等 Seven-Star-PLUS Safety Rating",
-      "summary": "華航取得 AirlineRatings 飛航安全最高進階評等「Seven-Star-PLUS Safety Rating」。 該評鑑實際檢視旅客登機、飛航、離機等安全程序；華航受評航班涵蓋不同機型、艙等、航程和時段。 華航自2005年通過 IATA IOSA 查核，至今維持認證。",
-      "time": "12/16 12:51",
-      "url": "https://news.cnyes.com/news/id/6695034",
+      "source_id": "6695421",
+      "title": "〈中信金併安泰銀〉隆力兩階段處分估拿回112億元 徐世偉曝三大股東點頭關鍵原因",
+      "summary": "中信金斥資310億元收購安泰銀100%股權，隆力、宏泰及歐力士三大股東均簽署書面承諾支持。 隆力持股約50.9%，採雙階段處分，綜合平均出售價格約每股11.2元。 安泰銀強調雙軌交易確保退場確定性，並承諾與工會溝通員工安置及權益保障。",
+      "time": "12/17 00:11",
+      "url": "https://news.cnyes.com/news/id/6695421",
       "category": "台股",
       "stocks": [
-        "2610"
+        "2849",
+        "2891"
       ]
     },
     {
       "id": "N12",
-      "source_id": "6695035",
-      "title": "代理式AI引爆上行流量飆升5倍 愛立信點名FWA、換機潮成台廠長線紅利",
-      "summary": "愛立信估2031年行動網路上行流量將達2025年2至5倍，AI應用帶動5G SA升級。 全球FWA連接數現2.1億戶，2032年估增至3.5億戶；聯發科等台灣供應鏈受惠。 5G SA可延長待機並支援RedCap，愛立信稱將催化AI穿戴與新一代手機換機潮。",
-      "time": "12/16 12:50",
-      "url": "https://news.cnyes.com/news/id/6695035",
+      "source_id": "6695230",
+      "title": "〈中信金併安泰銀〉高麗雪：合併案不影響股利 兩銀行總資產8.1兆元將躍國銀第一",
+      "summary": "",
+      "time": "12/16 23:53",
+      "url": "https://news.cnyes.com/news/id/6695230",
       "category": "台股",
-      "stocks": [
-        "2454"
-      ]
+      "stocks": []
     },
     {
       "id": "N13",
-      "source_id": "6684681",
-      "title": "〈焦點股〉買盤湧進 緯穎亮紅燈站回1500元關卡拚收復月線",
-      "summary": "",
-      "time": "12/16 12:36",
-      "url": "https://news.cnyes.com/news/id/6684681",
+      "source_id": "6695185",
+      "title": "台積電砸518億美元擴張美日版圖 推升前11月整體對外投資爆增93.84%",
+      "summary": "前11月僑外來台投資211億1910萬7000美元，年增97.68%；核准2064件，外資近乎翻倍。 最大案為Micron增資台灣美光94億4996萬美元，ORSTED、MIT HAI LONG與COUPANG也有大額投資。 前11月對外投資703億5942萬3000美元、年增93.84%",
+      "time": "12/16 22:04",
+      "url": "https://news.cnyes.com/news/id/6695185",
       "category": "台股",
       "stocks": [
-        "6669"
+        "2330",
+        "2408"
       ]
     },
     {
       "id": "N14",
-      "source_id": "6695032",
-      "title": "盤中速報 - 集中市場加權指數上漲723.05點至36825.11點，漲幅2%",
-      "summary": "",
-      "time": "12/16 12:34",
-      "url": "https://news.cnyes.com/news/id/6695032",
+      "source_id": "6695179",
+      "title": "鴻海旗下亞灣超算砸273億元 向戴爾採購設備擴充AI算力",
+      "summary": "鴻海代子公司亞灣超算向戴爾取得算力叢集及相關設備，交易金額273.26億元，用於擴充AI算力基礎設施。 亞灣超算首座5MW AI集群7月底上線，已簽首批長期租賃合約、使用率逾9成。 亞灣超算推進台灣100MW AI資料中心計畫，並與IBM合作企業級AI平台，布局亞太市場。",
+      "time": "12/16 21:13",
+      "url": "https://news.cnyes.com/news/id/6695179",
       "category": "台股",
       "stocks": []
     },
     {
       "id": "N15",
-      "source_id": "6695028",
-      "title": "盤中速報 - 櫃買市場加權指數上漲9.2點至289.97點，漲幅3.28%",
-      "summary": "",
-      "time": "12/16 12:29",
-      "url": "https://news.cnyes.com/news/id/6695028",
+      "source_id": "6695175",
+      "title": "特化大廠寵員工！奇鈦科攜手合庫推持股信託 強化長期資產規劃",
+      "summary": "奇鈦科攜手合庫銀行推動員工持股信託，由合庫擔任受託銀行。 制度結合企業提撥與員工自願提存，協助員工進行長期資產規劃並共享企業成長果實。 奇鈦科盼藉此深化員工照顧、落實ESG；合庫也將持續推廣多元化信託服務。",
+      "time": "12/16 21:01",
+      "url": "https://news.cnyes.com/news/id/6695175",
       "category": "台股",
       "stocks": []
     },
     {
       "id": "N16",
-      "source_id": "6695023",
-      "title": "泛公股行庫獲利創高繳庫120億破紀錄！國票金為何免繳庫？財長解答了",
-      "summary": "",
-      "time": "12/16 12:26",
-      "url": "https://news.cnyes.com/news/id/6695023",
+      "source_id": "6695147",
+      "title": "道瓊、那指今年漲幅全吐光！台股大漲27.3% 居19項指數之首",
+      "summary": "截至12/15，美股今年漲幅幾乎全失，道瓊跌0.7%、那指跌0.6%，僅標普500漲0.7%。 亞洲股市領先全球，台股今年漲27.3%居19項指數首位，南韓KOSPI漲19.6%、日經225漲15.6%。 歐股靠庫藏股與股息撐盤；匯豐、貝萊德看好AI、通膨放緩與Fed較溫和可支撐美股。",
+      "time": "12/16 20:58",
+      "url": "https://news.cnyes.com/news/id/6695147",
       "category": "台股",
-      "stocks": [
-        "2889"
-      ]
+      "stocks": []
     },
     {
       "id": "N17",
-      "source_id": "6695024",
-      "title": "習近平出席閉門晚宴 新華社：川普稱對台政策不變",
+      "source_id": "6695159",
+      "title": "中信金併安泰銀先短借付現金、明年Q3辦現增償還 3/12股臨會審議",
       "summary": "",
-      "time": "12/16 12:24",
-      "url": "https://news.cnyes.com/news/id/6695024",
-      "category": "國際",
-      "stocks": []
+      "time": "12/16 20:25",
+      "url": "https://news.cnyes.com/news/id/6695159",
+      "category": "台股",
+      "stocks": [
+        "2849",
+        "2891"
+      ]
     },
     {
       "id": "N18",
-      "source_id": "6695026",
-      "title": "盤中速報 - 集中市場加權指數上漲783.94點至36886點，漲幅2.17%",
-      "summary": "",
-      "time": "12/16 12:15",
-      "url": "https://news.cnyes.com/news/id/6695026",
+      "source_id": "6695148",
+      "title": "中信金斥310億元娶安泰銀 每股20.6元轉換溢價近2成",
+      "summary": "中信金斥資310億元收購安泰銀100%股權，交易拆分私募股權買賣與股份轉換兩階段進行。 安泰銀每股20.6元股份轉換價，較收盤價17.3元溢價近20%，主要股東均表態支持。 合併後中信銀總資產將突破8.1兆元，國內分行增至210家，躍居國銀第二大。",
+      "time": "12/16 20:10",
+      "url": "https://news.cnyes.com/news/id/6695148",
       "category": "台股",
-      "stocks": []
+      "stocks": [
+        "2849",
+        "2891"
+      ]
     },
     {
       "id": "N19",
-      "source_id": "6695025",
-      "title": "盤中速報 - 櫃買市場加權指數上漲8.41點至289.18點，漲幅3%",
-      "summary": "",
-      "time": "12/16 12:15",
-      "url": "https://news.cnyes.com/news/id/6695025",
+      "source_id": "6695149",
+      "title": "美選後產業大洗牌！台經院張建一：加密貨幣與AI監管趨嚴 綠能將「重返榮耀」",
+      "summary": "張建一指美國期中選後美債殖利率看滑、美元走弱，民主黨主導國會將強化對AI、加密貨幣與大型銀行監管。 綠能與乾淨能源可望受惠乾淨能源補貼延續，太陽能、風電、電動車電池及電網基建族群有利。 面對2027年地緣政治與供應鏈變數，他建議企業以A3策略地圖強化敏捷、吸收與調整空間。",
+      "time": "12/16 20:02",
+      "url": "https://news.cnyes.com/news/id/6695149",
       "category": "台股",
       "stocks": []
     },
     {
       "id": "N20",
-      "source_id": "6694810",
-      "title": "近30年來首次！澳洲央行拋售黃金",
-      "summary": "",
-      "time": "12/16 12:13",
-      "url": "https://news.cnyes.com/news/id/6694810",
-      "category": "國際",
-      "stocks": []
+      "source_id": "6695150",
+      "title": "央行會議明登場 三三會林伯豐：傳產大環境仍艱辛、籲不應升息",
+      "summary": "央行明日召開今年第4次理監事會，林伯豐稱台灣通膨控制得宜，呼籲不應升息。 他指出台積電等高科技缺貨恐延續至2027年底或2028年，AI與晶片強、傳產仍辛苦。 對股市修正與國安基金議題，他認為基金規模越高越好，但政府應以政策支持市場。",
+      "time": "12/16 19:59",
+      "url": "https://news.cnyes.com/news/id/6695150",
+      "category": "台股",
+      "stocks": [
+        "1101",
+        "2330"
+      ]
     },
     {
       "id": "N21",
-      "source_id": "6694785",
-      "title": "川習閉門晚宴長達156分鐘！AI護欄成焦點",
-      "summary": "川普與習近平在佛州邁阿密晚宴 2小時36分，首要議題是 AI 安全護欄，會後未公布具體成果。 川普稱若中國不設 AI 護欄，美國也不能單方面限制；美中已原則同意討論先進AI安全架構但未建立正式機制。 美中貿易休兵協議明年1月10日到期，葛里爾看好期限前展延；川普稱中國增購黃豆、訂250架波音。",
-      "time": "12/16 12:09",
-      "url": "https://news.cnyes.com/news/id/6694785",
-      "category": "國際",
-      "stocks": []
+      "source_id": "6695143",
+      "title": "AI需求推升買氣 台光電與大立光今年計砸137億元在台購地高達11筆",
+      "summary": "AI需求推升下，台光電與大立光今年合計投資137.35億元，買進11筆廠房及土地。 台光電16日再以9.58億元買下觀音工業區3900坪土地與2441坪廠房，今年桃園、林園三筆工業不動產合計42.76億元。 大立光今年6月以來8度公告購置台中工業不動產，累計94.59億元、約2.03萬坪。",
+      "time": "12/16 19:39",
+      "url": "https://news.cnyes.com/news/id/6695143",
+      "category": "台股",
+      "stocks": [
+        "1402",
+        "2383",
+        "3008"
+      ]
     },
     {
       "id": "N22",
-      "source_id": "6684682",
-      "title": "〈焦點股〉華城11月營收回溫、下半年展望正面 法說前股價暖身亮紅燈",
+      "source_id": "6695146",
+      "title": "台股大V轉外資竟買超不到1億元 外資連2賣台積電、倒貨3檔金融股",
+      "summary": "台股今收36,866點、漲764點，成交量8,658億元，三大法人合計買超43.55億元。 外資買超主動中信台灣收益6.12萬張最多，賣超主動統一台股增長7.63萬張、台積電連2日遭賣超。 法人指外資期貨空單增至9.95萬口，現貨與期貨布局偏保守；35,400點附近未跌破，短線拉回可樂觀看待。",
+      "time": "12/16 19:39",
+      "url": "https://news.cnyes.com/news/id/6695146",
+      "category": "台股",
+      "stocks": [
+        "0050",
+        "2330",
+        "2883",
+        "2887",
+        "2890"
+      ]
+    },
+    {
+      "id": "N23",
+      "source_id": "6695141",
+      "title": "和運租車整合移動服務 斥資逾3.6億元買下和雲全數股權",
+      "summary": "和運租車董事會通過，斥近3.64億元向關係人和泰聯網買進和雲行動服務全數股權。 交易完成後，和運租車對和雲持股將由50.82%升至100%，每股取得價10.5元。 公司稱可深化移動服務整合，提升營運效能、決策效率與資源協同。",
+      "time": "12/16 19:36",
+      "url": "https://news.cnyes.com/news/id/6695141",
+      "category": "台股",
+      "stocks": [
+        "7855"
+      ]
+    },
+    {
+      "id": "N24",
+      "source_id": "6695140",
+      "title": "環球購物重磅找來日本atré合作！車站升級範圍涵蓋台鐵、機捷這些據點",
       "summary": "",
-      "time": "12/16 12:07",
-      "url": "https://news.cnyes.com/news/id/6684682",
+      "time": "12/16 19:22",
+      "url": "https://news.cnyes.com/news/id/6695140",
+      "category": "台股",
+      "stocks": [
+        "2520"
+      ]
+    },
+    {
+      "id": "N25",
+      "source_id": "6695136",
+      "title": "搶攻AI記憶體商機！兆豐銀主辦宇瞻50億元聯貸 超額認購1.43倍",
+      "summary": "兆豐銀統籌宇瞻50億元聯貸案今簽約，超額認購1.43倍。 宇瞻2026年前三季營收253億元、年增216.8%，創同期新高。 聯貸資金將償債與充實營運金，並結合永續績效連結指標。",
+      "time": "12/16 19:17",
+      "url": "https://news.cnyes.com/news/id/6695136",
+      "category": "台股",
+      "stocks": [
+        "8271"
+      ]
+    },
+    {
+      "id": "N26",
+      "source_id": "6695135",
+      "title": "AI追價意願歸零！摩根：43%全球經理人變心 轉向銀行保險類股",
+      "summary": "全球經理人12月調查顯示，43%轉進防禦型類股，較11月增10個百分點；持續加碼AI比重降至0%。 銀行、公用事業、保險獲淨加碼21、19、15個百分點，非循環性消費、電信、零售百貨則遭減碼。 00401A早自9月提高防禦股配置，近期台股波動下展現相對抗跌韌性。",
+      "time": "12/16 18:58",
+      "url": "https://news.cnyes.com/news/id/6695135",
+      "category": "台股",
+      "stocks": []
+    },
+    {
+      "id": "N27",
+      "source_id": "6695132",
+      "title": "中鴻明年元月內銷開平盤 降低下游採購成本波動風險",
+      "summary": "",
+      "time": "12/16 18:53",
+      "url": "https://news.cnyes.com/news/id/6695132",
+      "category": "台股",
+      "stocks": [
+        "2014"
+      ]
+    },
+    {
+      "id": "N28",
+      "source_id": "6684686",
+      "title": "AI融資烏雲籠罩市場憂影響AI產業 童子賢重申AI重要性",
+      "summary": "",
+      "time": "12/16 18:39",
+      "url": "https://news.cnyes.com/news/id/6684686",
+      "category": "台股",
+      "stocks": [
+        "4938"
+      ]
+    },
+    {
+      "id": "N29",
+      "source_id": "6695128",
+      "title": "大摩也按讚！大幅上修台灣2027年GDP衝8.7% 看好AI引擎「馬力全開」",
+      "summary": "大摩上修台灣2026年實質GDP成長率至13.5%，2027年8.7%、2028年6.1%，主因AI需求強勁支撐出口。 企業資本支出與內需推升2027年固定投資年增17.5%，民間消費升至7.7%。 因通膨壓力升溫，大摩估央行2026年12月、2027年6月各升息半碼，但示警全球AI投資放緩風險。",
+      "time": "12/16 18:34",
+      "url": "https://news.cnyes.com/news/id/6695128",
+      "category": "台股",
+      "stocks": []
+    },
+    {
+      "id": "N30",
+      "source_id": "6695127",
+      "title": "皇家可口看明年冰品及急凍熟麵雙成長 另增冷凍麵糰經銷新業務",
+      "summary": "皇家可口急凍熟麵新產線今年元月完工，產能增100%，明年中滿載後規劃第4條，評估泰國或美國設廠 明年起承接南僑冷凍麵糰對非烘焙業經銷權，靠2萬家餐飲客戶與冷鏈物流，盼成明年成長動力 冰品今年首度進台美式量販上架，2029年Q4桃園第3廠投產；2026年1-9月營收19.11億、EPS 3.62元",
+      "time": "12/16 18:33",
+      "url": "https://news.cnyes.com/news/id/6695127",
+      "category": "台股",
+      "stocks": [
+        "1702",
+        "7791"
+      ]
+    },
+    {
+      "id": "N31",
+      "source_id": "6695129",
+      "title": "凱基銀深化私銀業務 攜開發資本推首檔未具證基金布局全球私募",
+      "summary": "",
+      "time": "12/16 18:32",
+      "url": "https://news.cnyes.com/news/id/6695129",
+      "category": "台股",
+      "stocks": []
+    },
+    {
+      "id": "N32",
+      "source_id": "6695130",
+      "title": "慧友台灣精品獎五箭齊發創歷年新高 深化輝達與高通平台搶攻Physical AI商機",
+      "summary": "慧友(5484-TW)第35屆台灣精品獎5項參選產品全數獲獎，創單屆新高。 EAR-100T鎖定人形機器人、自主移動機器人與Physical AI。 SQA-8B2、SQA-8D2、Sarea AEGIS與QXe-900分別強化智慧影像、VLM/VSS告警與工業檢測，助力智慧製造與場域管理。",
+      "time": "12/16 18:30",
+      "url": "https://news.cnyes.com/news/id/6695130",
+      "category": "台股",
+      "stocks": [
+        "5484"
+      ]
+    },
+    {
+      "id": "N33",
+      "source_id": "6695115",
+      "title": "秀泰影城預計明年1月上旬登錄興櫃 北高新據點加入明年營運成長",
+      "summary": "",
+      "time": "12/16 18:28",
+      "url": "https://news.cnyes.com/news/id/6695115",
+      "category": "台股",
+      "stocks": []
+    },
+    {
+      "id": "N34",
+      "source_id": "6695126",
+      "title": "展新投顧估聯準會2027下半年重啟降息 股債迎布局契機",
+      "summary": "",
+      "time": "12/16 18:25",
+      "url": "https://news.cnyes.com/news/id/6695126",
+      "category": "台股",
+      "stocks": []
+    },
+    {
+      "id": "N35",
+      "source_id": "6695123",
+      "title": "彩虹到向陽計畫 台塑集團前總裁王文淵現身頒獎",
+      "summary": "",
+      "time": "12/16 18:09",
+      "url": "https://news.cnyes.com/news/id/6695123",
+      "category": "台股",
+      "stocks": [
+        "1301"
+      ]
+    },
+    {
+      "id": "N36",
+      "source_id": "6684685",
+      "title": "華城明年AIDC營收比重逾2成 訂單能見度看至2030年",
+      "summary": "華城看至2030年訂單能見度，AIDC需求強勁，明年相關營收比重估達22%。 觀音3B廠已投產、台中廠明年Q2完工，變壓器產能將由5萬MVA增至9萬MVA。 今年前11月外銷營收占63.09%、台電占27%，明年成長動能看台電電網、美國基建與潔淨能源。",
+      "time": "12/16 18:03",
+      "url": "https://news.cnyes.com/news/id/6684685",
       "category": "台股",
       "stocks": [
         "1519"
       ]
     },
     {
-      "id": "N23",
-      "source_id": "6694774",
-      "title": "巴菲特99%遺產捐做慈善 遺囑中最令人意外安排是？",
-      "summary": "巴菲特遺囑撥出2,000萬美元分給20多位親友前同事，另設信託應付醫療緊急與財務危機 幾乎所有波克夏持股、估值約1,530億美元捐慈善；另留1億美元給遺孀，3名子女各獲2,000萬美元 他也照顧員工與家族基金會：奧馬哈總部員工每人10萬美元，助理 300萬美元、Marc Hamburg 200萬美元",
-      "time": "12/16 12:00",
-      "url": "https://news.cnyes.com/news/id/6694774",
-      "category": "國際",
-      "stocks": []
-    },
-    {
-      "id": "N24",
-      "source_id": "6695021",
-      "title": "環工業者山林水擬以發行CB及現增自市場籌約12億元",
-      "summary": "山林水擬發行CB及現增籌資約12億元，已送件金管會，最快2027年首季完成募集。 今年前三季營收36.97億元、年增3%；毛利率30%，稅後純益6.33億元、年增70%，EPS 3.13元。 截至2026年第三季合約存量325億元；寶山二期完工、外埔園區二期預計明年4月完工，廚餘量能升至9萬噸。",
-      "time": "12/16 11:56",
-      "url": "https://news.cnyes.com/news/id/6695021",
-      "category": "台股",
-      "stocks": [
-        "2330",
-        "8473"
-      ]
-    },
-    {
-      "id": "N25",
-      "source_id": "6695017",
-      "title": "台積電遭錯殺？高盛逆勢上調獲利預測 目標價喊3500元",
-      "summary": "高盛稱台積電估值回落至10.8倍，逆勢上調2027、2028年獲利預測並喊目標價3,500元 預估2026年營收年增48%，2027至2029年營收CAGR約30%，營益率將由51%升至63% 看好1至3奈米占晶圓營收比重2029年升至74%，先進封裝與資本支出規模強化護城河",
-      "time": "12/16 11:53",
-      "url": "https://news.cnyes.com/news/id/6695017",
-      "category": "台股",
-      "stocks": [
-        "2330"
-      ]
-    },
-    {
-      "id": "N26",
-      "source_id": "6694808",
-      "title": "泰國內閣批准 將向外國遊客收取旅遊入境費",
-      "summary": "",
-      "time": "12/16 11:43",
-      "url": "https://news.cnyes.com/news/id/6694808",
-      "category": "國際",
-      "stocks": []
-    },
-    {
-      "id": "N27",
-      "source_id": "6694966",
-      "title": "盤中速報 - 櫃買市場加權指數上漲5.63點至286.4點，漲幅2.01%",
-      "summary": "",
-      "time": "12/16 11:08",
-      "url": "https://news.cnyes.com/news/id/6694966",
-      "category": "台股",
-      "stocks": []
-    },
-    {
-      "id": "N28",
-      "source_id": "6694953",
-      "title": "饗賓餐旅訂於1/5上市 明起競拍 底價為150元",
-      "summary": "饗賓餐旅擬1月5日上市，競拍80%、底價150元，公開申購20%，承銷價上限192元。 競拍12月17日至21日、12月23日開標；公開申購12月22日至24日。 饗賓今年前3季EPS 12.35元，明年擬新開逾20店，總店數將達126家以上。",
-      "time": "12/16 10:53",
-      "url": "https://news.cnyes.com/news/id/6694953",
-      "category": "台股",
-      "stocks": [
-        "7883"
-      ]
-    },
-    {
-      "id": "N29",
-      "source_id": "6694951",
-      "title": "預言AI泡沬？台股日均量衝1.5兆明年預算只估1.1兆！莊翠雲曝財部有此「考量」",
-      "summary": "彭博示警AI泡沫若破裂，全球恐損失1.7兆美元，台灣與南韓受創最深。 立院關切AI降溫對116年度稅收衝擊，聚焦證交稅、營所稅與營業稅。 莊翠雲稱今年出口、外銷訂單創高，明年證交稅以日均成交值1.1兆元保守估算，財政具抗震韌性。",
-      "time": "12/16 10:52",
-      "url": "https://news.cnyes.com/news/id/6694951",
-      "category": "台股",
-      "stocks": []
-    },
-    {
-      "id": "N30",
-      "source_id": "6694949",
-      "title": "低軌衛星升級潮來了：2027 年台廠商機在哪裡？",
-      "summary": "低軌衛星需求擴及航空、海事、企業與政府市場，2027年成長主軸仍是星系部署與規格升級。 Starlink 2026年第三季消費用戶1,360萬、年增89%；企業與政府收入年增91%至21.3億美元。 昇達科、華通、台光電、台燿、萊德光電、啟碁切入供應鏈，若發射與認證順利有望受惠。",
-      "time": "12/16 10:40",
-      "url": "https://news.cnyes.com/news/id/6694949",
-      "category": "台股",
-      "stocks": []
-    },
-    {
-      "id": "N31",
-      "source_id": "6694945",
-      "title": "人潮塞爆惹眾怒 高鐵：自由座閘門管制仍會常態化",
-      "summary": "高鐵因新竹站自由座閘門管制引發旅客擠爆抱怨，宣布12月19日至1月30日每周六加開3班半程車。 增班為南港-台中區間，含2班北上、1班南下，盼滿足桃竹地區周末旅運需求。 高鐵未來仍將視人潮常態化管制。",
-      "time": "12/16 10:24",
-      "url": "https://news.cnyes.com/news/id/6694945",
-      "category": "台股",
-      "stocks": [
-        "2633"
-      ]
-    },
-    {
-      "id": "N32",
-      "source_id": "6684592",
-      "title": "高端疫苗與Vaxart達成區域獨家授權協議 攻亞洲市場口服諾羅病毒疫苗",
-      "summary": "高端疫苗與Vaxart簽區域獨家授權，推進口服諾羅病毒疫苗開發。 高端取得台灣、南韓、港澳及11個東南亞國家開發商業化權利，2027年擬在台灣啟動二期。 高端子公司認購Vaxart普通股200萬美元，Vaxart可收最高約1億美元里程碑款與權利金。",
-      "time": "12/16 10:22",
-      "url": "https://news.cnyes.com/news/id/6684592",
-      "category": "台股",
-      "stocks": [
-        "6457"
-      ]
-    },
-    {
-      "id": "N33",
-      "source_id": "6694936",
-      "title": "台積電赴德州惹議 龔明鑫保證：1.6與1.4奈米根留台灣 2030年前不變",
-      "summary": "龔明鑫稱台積電最先進製程、最大產能與完整供應鏈都留台灣，2030年前1.6奈米、1.4奈米只在台生產。 台積電赴德州投資仍在最後討論與審核，德州州議會與州政府持續辦理相關程序。 龔明鑫看好台灣今年經濟成長率13.28%、明年逾6%，強調股市終將反映基本面，電價則盼民生凍漲、工業用電求穩。",
-      "time": "12/16 09:58",
-      "url": "https://news.cnyes.com/news/id/6694936",
-      "category": "台股",
-      "stocks": [
-        "2330"
-      ]
-    },
-    {
-      "id": "N34",
-      "source_id": "6694904",
-      "title": "台積電創對等關稅股災來新低價 台股台幣還在探底比11月慘",
-      "summary": "",
-      "time": "12/16 09:50",
-      "url": "https://news.cnyes.com/news/id/6694904",
-      "category": "台股",
-      "stocks": [
-        "2330",
-        "2454",
-        "2455",
-        "3026",
-        "3189",
-        "6213",
-        "6223",
-        "6515",
-        "8046"
-      ]
-    },
-    {
-      "id": "N35",
-      "source_id": "6694923",
-      "title": "〈焦點股〉牧德首祭庫藏股護盤迎擊賣壓 股價量增逆勢上漲",
-      "summary": "牧德首度自12月15日至2027年2月14日買回800張庫藏股，價格區間350至600元。 牧德早盤逆勢上漲，最高496.5元；PCB設備股則普遍重挫。 牧德2026年1-3季營收30.03億元、EPS 14.92元，對應AI需求設備占比約70%。",
-      "time": "12/16 09:49",
-      "url": "https://news.cnyes.com/news/id/6694923",
-      "category": "台股",
-      "stocks": [
-        "3455",
-        "3563",
-        "4577",
-        "6727"
-      ]
-    },
-    {
-      "id": "N36",
-      "source_id": "6694886",
-      "title": "〈台股開盤〉美國PPI超預期升息疑慮升溫 台積電跌破2000元 大盤跌逾千點失守3萬5",
-      "summary": "",
-      "time": "12/16 09:32",
-      "url": "https://news.cnyes.com/news/id/6694886",
-      "category": "台股",
-      "stocks": [
-        "2308",
-        "2317",
-        "2330",
-        "2359",
-        "2374",
-        "2382",
-        "2454",
-        "2471",
-        "2630",
-        "3711",
-        "4585",
-        "5314",
-        "6697",
-        "7402",
-        "7767",
-        "8033",
-        "8234"
-      ]
-    },
-    {
       "id": "N37",
-      "source_id": "6694871",
-      "title": "盤中速報 - 集中市場加權指數下跌-1087.58點至35014.48點，跌幅3.01%",
-      "summary": "",
-      "time": "12/16 09:21",
-      "url": "https://news.cnyes.com/news/id/6694871",
-      "category": "台股",
-      "stocks": []
-    },
-    {
-      "id": "N38",
-      "source_id": "6694832",
-      "title": "【拒絕本夢比！】 物理AI商機狂飆370倍 嚴選8檔台灣機器人軍火商",
-      "summary": "麥肯錫估全球通用機器人市場將自去年不到10億美元，成長至2040年3,700億美元。 上銀、大銀微系統、直得、台灣精銳切入人形機器人精密傳動供應鏈，營收多創高。 研華、凌華、台達電與盟立布局AI運算、控制與關節模組，接單與出貨同步升溫。",
-      "time": "12/16 09:13",
-      "url": "https://news.cnyes.com/news/id/6694832",
-      "category": "台股",
-      "stocks": [
-        "1597",
-        "2049",
-        "2308",
-        "2395",
-        "2464",
-        "4576",
-        "4583",
-        "6166"
-      ]
-    },
-    {
-      "id": "N39",
-      "source_id": "6694831",
-      "title": "盤中速報 - 櫃買市場加權指數下跌-8.46點至272.31點，跌幅3.01%",
-      "summary": "",
-      "time": "12/16 09:08",
-      "url": "https://news.cnyes.com/news/id/6694831",
-      "category": "台股",
-      "stocks": []
-    },
-    {
-      "id": "N40",
-      "source_id": "6694830",
-      "title": "盤中速報 - 集中市場加權指數下跌-726.23點至35375.83點，跌幅2.01%",
-      "summary": "",
-      "time": "12/16 09:08",
-      "url": "https://news.cnyes.com/news/id/6694830",
-      "category": "台股",
-      "stocks": []
-    },
-    {
-      "id": "N41",
       "source_id": "6684586",
       "title": "〈台股盤前要聞〉富邦金11月所得稅費用高獲利僅2.2億元、國泰台大估明年GDP成長5.1%",
       "summary": "",
@@ -1468,6 +1651,201 @@
         "2881",
         "2882",
         "6505"
+      ]
+    },
+    {
+      "id": "N38",
+      "source_id": "",
+      "title": "3661 世芯-KY - 創意、世芯四檔動能強- 股市爆料同學會",
+      "summary": "",
+      "time": "",
+      "url": "https://www.cmoney.tw/forum/article/191696886",
+      "category": "個股",
+      "source": "CMoney",
+      "stocks": [
+        "3443"
+      ]
+    },
+    {
+      "id": "N39",
+      "source_id": "",
+      "title": "創意、世芯 四檔動能強 | 權證特區 | 證券",
+      "summary": "",
+      "time": "",
+      "url": "https://money.udn.com/money/story/5739/9944524",
+      "category": "個股",
+      "source": "經濟日報",
+      "stocks": [
+        "3443"
+      ]
+    },
+    {
+      "id": "N40",
+      "source_id": "",
+      "title": "3443 創意 - #機器人 #低軌衛星#IPC - 股市爆料同學會",
+      "summary": "",
+      "time": "",
+      "url": "https://www.cmoney.tw/forum/article/191685352",
+      "category": "個股",
+      "source": "CMoney",
+      "stocks": [
+        "3443"
+      ]
+    },
+    {
+      "id": "N41",
+      "source_id": "",
+      "title": "高盛喊聯發科7100元！創意跌停翻漲停 IC設計大軍殺回來了",
+      "summary": "",
+      "time": "",
+      "url": "https://news.wearn.com/c2169126.html",
+      "category": "個股",
+      "source": "聚財網",
+      "stocks": [
+        "3443"
+      ]
+    },
+    {
+      "id": "N42",
+      "source_id": "",
+      "title": "2303 聯電 - 砸1389億產能建置！聯電發重訊向智原買IP授權 - 股市爆料同學會",
+      "summary": "",
+      "time": "",
+      "url": "https://www.cmoney.tw/forum/article/191686971",
+      "category": "個股",
+      "source": "CMoney",
+      "stocks": [
+        "3035"
+      ]
+    },
+    {
+      "id": "N43",
+      "source_id": "",
+      "title": "聯電斥300萬美元買下智原IP！讓客戶晶片開發快3至6個月",
+      "summary": "",
+      "time": "",
+      "url": "https://news.videoland.com.tw/article/186a8e57-eac2-43bd-a7e7-43ab634d3d41.html",
+      "category": "個股",
+      "source": "緯來新聞網",
+      "stocks": [
+        "3035"
+      ]
+    },
+    {
+      "id": "N44",
+      "source_id": "",
+      "title": "聯電通過1389億元資本預算建置新產能，並向智原取得IP授權-財經焦點情報站",
+      "summary": "",
+      "time": "",
+      "url": "https://cmnews.com.tw/article/forumnews-159bfddd-f94b-11f1-88c1-1aa0ae8ed5f8",
+      "category": "個股",
+      "source": "CMoney投資網誌",
+      "stocks": [
+        "3035"
+      ]
+    },
+    {
+      "id": "N45",
+      "source_id": "",
+      "title": "砸1389億產能建置！聯電發重訊向智原買IP授權 縮短晶片開發時程3至6個月",
+      "summary": "",
+      "time": "",
+      "url": "https://www.ftnn.com.tw/news/605795",
+      "category": "個股",
+      "source": "FTNN 新聞網",
+      "stocks": [
+        "3035"
+      ]
+    },
+    {
+      "id": "N46",
+      "source_id": "",
+      "title": "【即時新聞】世芯-KY盤中強勢亮燈漲停4,495元！11月營收創歷史新高達105.45億",
+      "summary": "",
+      "time": "",
+      "url": "https://www.cmoney.tw/forum/article/191695132",
+      "category": "個股",
+      "source": "CMoney",
+      "stocks": [
+        "3661"
+      ]
+    },
+    {
+      "id": "N47",
+      "source_id": "",
+      "title": "3661 世芯-KY - 11月到今天，大盤 台積電 和世芯的走勢曲線圖 - 股市爆料同學會",
+      "summary": "",
+      "time": "",
+      "url": "https://www.cmoney.tw/forum/article/191695052",
+      "category": "個股",
+      "source": "CMoney",
+      "stocks": [
+        "3661"
+      ]
+    },
+    {
+      "id": "N48",
+      "source_id": "",
+      "title": "重倉創意、世芯-KY、信驊、華邦電全漲停！「這檔ETF」暴漲8.75% 奪台股被動ETF漲幅冠軍",
+      "summary": "",
+      "time": "",
+      "url": "https://www.ftnn.com.tw/news/605733",
+      "category": "個股",
+      "source": "FTNN 新聞網",
+      "stocks": [
+        "3661"
+      ]
+    },
+    {
+      "id": "N49",
+      "source_id": "",
+      "title": "【即時新聞】啟碁(6285)盤中爆量直奔漲停232.5元，雙題材發酵帶動強勢反撲！",
+      "summary": "",
+      "time": "",
+      "url": "https://www.cmoney.tw/forum/article/191696461",
+      "category": "個股",
+      "source": "CMoney",
+      "stocks": [
+        "6285"
+      ]
+    },
+    {
+      "id": "N50",
+      "source_id": "",
+      "title": "6285 啟碁- 2026/12/17 利K賺選股方針- 股市爆料同學會",
+      "summary": "",
+      "time": "",
+      "url": "https://www.cmoney.tw/forum/article/191694765",
+      "category": "個股",
+      "source": "CMoney",
+      "stocks": [
+        "6285"
+      ]
+    },
+    {
+      "id": "N51",
+      "source_id": "",
+      "title": "星鏈V3升級引爆商機！啟碁、萊德光電亮燈 低軌衛星大軍強勢回歸",
+      "summary": "",
+      "time": "",
+      "url": "https://news.wearn.com/c2169056.html",
+      "category": "個股",
+      "source": "聚財網",
+      "stocks": [
+        "6285"
+      ]
+    },
+    {
+      "id": "N52",
+      "source_id": "",
+      "title": "啟碁董事會決議對NEWEB VIETNAM增資，計6000萬美元",
+      "summary": "",
+      "time": "",
+      "url": "https://www.ttv.com.tw/finance/view/12202616163327DAD997A8344D7B8559BBF02590E4FE8EF5/587",
+      "category": "個股",
+      "source": "台視全球資訊網",
+      "stocks": [
+        "6285"
       ]
     }
   ]
