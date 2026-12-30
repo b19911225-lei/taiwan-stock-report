@@ -1,0 +1,2039 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-31T01:22:54+08:00",
+  "market": {
+    "close": 39075.91,
+    "chg": 301.47,
+    "chg_pct": 0.78,
+    "money_100m": 4750.0,
+    "breadth": {
+      "up": 521,
+      "limit_up": 16,
+      "down": 441,
+      "limit_down": 1,
+      "flat": 104
+    },
+    "top_turnover": [
+      {
+        "stock_id": "2330",
+        "name": "台積電",
+        "close": 2175.0,
+        "chg_pct": 1.64,
+        "value_100m": 366.76
+      },
+      {
+        "stock_id": "3037",
+        "name": "欣興",
+        "close": 631.0,
+        "chg_pct": 3.78,
+        "value_100m": 265.25
+      },
+      {
+        "stock_id": "2454",
+        "name": "聯發科",
+        "close": 3720.0,
+        "chg_pct": 1.22,
+        "value_100m": 124.51
+      },
+      {
+        "stock_id": "2464",
+        "name": "盟立",
+        "close": 203.5,
+        "chg_pct": 1.24,
+        "value_100m": 107.18
+      },
+      {
+        "stock_id": "3443",
+        "name": "創意",
+        "close": 6855.0,
+        "chg_pct": 3.47,
+        "value_100m": 102.96
+      }
+    ],
+    "institutional_100m": {
+      "foreign": -164.41,
+      "sitc": 19.6,
+      "dealer": 64.05
+    }
+  },
+  "us_markets": [
+    {
+      "id": "^DJI",
+      "name": "道瓊",
+      "date": "2026-12-29",
+      "close": 50455.94,
+      "chg_pct": -0.05
+    },
+    {
+      "id": "^GSPC",
+      "name": "S&P 500",
+      "date": "2026-12-29",
+      "close": 7393.4,
+      "chg_pct": -0.34
+    },
+    {
+      "id": "^IXIC",
+      "name": "那斯達克",
+      "date": "2026-12-29",
+      "close": 24936.33,
+      "chg_pct": -0.61
+    },
+    {
+      "id": "^SOX",
+      "name": "費城半導體",
+      "date": "2026-12-29",
+      "close": 9634.8,
+      "chg_pct": -1.94
+    },
+    {
+      "id": "TSM",
+      "name": "台積電 ADR",
+      "date": "2026-12-29",
+      "close": 342.59,
+      "chg_pct": -1.56
+    }
+  ],
+  "themes": [
+    {
+      "theme": "T4_HBM先進封裝",
+      "name": "HBM先進封裝",
+      "avg_chg_pct": 0.62
+    },
+    {
+      "theme": "T2_CPO光通訊",
+      "name": "CPO光通訊",
+      "avg_chg_pct": 0.31
+    },
+    {
+      "theme": "T1_AI伺服器CoWoS",
+      "name": "AI伺服器CoWoS",
+      "avg_chg_pct": -0.0
+    },
+    {
+      "theme": "T3_矽光子",
+      "name": "矽光子",
+      "avg_chg_pct": -0.03
+    },
+    {
+      "theme": "T5_散熱電源",
+      "name": "散熱電源",
+      "avg_chg_pct": -0.82
+    }
+  ],
+  "picks": [
+    {
+      "stock_id": "2618",
+      "name": "長榮航",
+      "themes": [
+        "市場掃描"
+      ],
+      "close": 47.5,
+      "today_chg": 3.26,
+      "chg_5d": 1.6,
+      "score": 70,
+      "score_breakdown": {
+        "momentum": 20,
+        "chip": 25,
+        "tech": 25,
+        "theme": 0
+      },
+      "signals": [
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "momentum_count": 4,
+      "vol_vs_20d": 0.47,
+      "vol_vs_5d": 0.59,
+      "inst_available": true,
+      "foreign_buy_days": 14,
+      "foreign_net_5d_lots": 61664,
+      "sitc_net_5d_lots": -74865,
+      "dealer_net_5d_lots": 2117,
+      "rsi14": 64.2,
+      "kd_cross": true,
+      "ma5": 46.14,
+      "ma20": 45.28,
+      "atr": 1.97,
+      "high_60d": 49.95,
+      "targets": {
+        "entry_low": 46.55,
+        "entry_high": 48.45,
+        "target1": 55.38,
+        "target_basis": "4倍ATR",
+        "stop_loss": 44.83,
+        "rr_ratio": 2.95
+      },
+      "tier": "A",
+      "tier_label": "嚴選",
+      "tier_note": null,
+      "related_news": [
+        "N41",
+        "N42"
+      ]
+    },
+    {
+      "stock_id": "2379",
+      "name": "瑞昱",
+      "themes": [
+        "AI伺服器CoWoS"
+      ],
+      "close": 917.0,
+      "today_chg": 0.77,
+      "chg_5d": 7.88,
+      "score": 58,
+      "score_breakdown": {
+        "momentum": 10,
+        "chip": 25,
+        "tech": 23,
+        "theme": 0
+      },
+      "signals": [
+        "M3",
+        "M6"
+      ],
+      "momentum_count": 2,
+      "vol_vs_20d": 1.34,
+      "vol_vs_5d": 0.72,
+      "inst_available": true,
+      "foreign_buy_days": 13,
+      "foreign_net_5d_lots": 6363,
+      "sitc_net_5d_lots": -3056,
+      "dealer_net_5d_lots": 334,
+      "rsi14": 72.9,
+      "kd_cross": false,
+      "ma5": 880.6,
+      "ma20": 748.1,
+      "atr": 54.64,
+      "high_60d": 952.0,
+      "targets": {
+        "entry_low": 898.66,
+        "entry_high": 935.34,
+        "target1": 1135.56,
+        "target_basis": "4倍ATR",
+        "stop_loss": 852.81,
+        "rr_ratio": 3.4
+      },
+      "tier": "A",
+      "tier_label": "嚴選",
+      "tier_note": null,
+      "related_news": [
+        "N43",
+        "N44",
+        "N45",
+        "N46"
+      ]
+    },
+    {
+      "stock_id": "3706",
+      "name": "神達",
+      "themes": [
+        "AI伺服器CoWoS"
+      ],
+      "close": 70.3,
+      "today_chg": 1.01,
+      "chg_5d": -2.77,
+      "score": 53,
+      "score_breakdown": {
+        "momentum": 15,
+        "chip": 15,
+        "tech": 23,
+        "theme": 0
+      },
+      "signals": [
+        "M3",
+        "M4",
+        "M6"
+      ],
+      "momentum_count": 3,
+      "vol_vs_20d": 0.59,
+      "vol_vs_5d": 0.37,
+      "inst_available": true,
+      "foreign_buy_days": 3,
+      "foreign_net_5d_lots": -4409,
+      "sitc_net_5d_lots": 22696,
+      "dealer_net_5d_lots": -1638,
+      "rsi14": 65.6,
+      "kd_cross": false,
+      "ma5": 71.46,
+      "ma20": 64.46,
+      "atr": 3.16,
+      "high_60d": 85.0,
+      "targets": {
+        "entry_low": 68.89,
+        "entry_high": 71.71,
+        "target1": 85.0,
+        "target_basis": "60日高點",
+        "stop_loss": 65.38,
+        "rr_ratio": 2.99
+      },
+      "tier": "A",
+      "tier_label": "嚴選",
+      "tier_note": null,
+      "related_news": [
+        "N47"
+      ]
+    },
+    {
+      "stock_id": "6416",
+      "name": "瑞祺電通",
+      "themes": [
+        "市場掃描"
+      ],
+      "close": 220.5,
+      "today_chg": 5.76,
+      "chg_5d": 30.86,
+      "score": 48,
+      "score_breakdown": {
+        "momentum": 15,
+        "chip": 10,
+        "tech": 23,
+        "theme": 0
+      },
+      "signals": [
+        "M1",
+        "M2",
+        "M6"
+      ],
+      "momentum_count": 3,
+      "vol_vs_20d": 2.88,
+      "vol_vs_5d": 1.66,
+      "inst_available": true,
+      "foreign_buy_days": 2,
+      "foreign_net_5d_lots": 2379,
+      "sitc_net_5d_lots": 3497,
+      "dealer_net_5d_lots": 1,
+      "rsi14": 91.1,
+      "kd_cross": false,
+      "ma5": 194.0,
+      "ma20": 152.18,
+      "atr": 16.75,
+      "high_60d": 229.0,
+      "targets": {
+        "entry_low": 216.09,
+        "entry_high": 224.91,
+        "target1": 287.5,
+        "target_basis": "4倍ATR",
+        "stop_loss": 205.06,
+        "rr_ratio": 4.34
+      },
+      "tier": "A",
+      "tier_label": "嚴選",
+      "tier_note": null,
+      "related_news": [
+        "N48",
+        "N49",
+        "N50",
+        "N51"
+      ]
+    },
+    {
+      "stock_id": "3029",
+      "name": "零壹",
+      "themes": [
+        "市場掃描"
+      ],
+      "close": 184.5,
+      "today_chg": 8.21,
+      "chg_5d": 6.96,
+      "score": 45,
+      "score_breakdown": {
+        "momentum": 20,
+        "chip": 0,
+        "tech": 25,
+        "theme": 0
+      },
+      "signals": [
+        "M1",
+        "M2",
+        "M5",
+        "M6"
+      ],
+      "momentum_count": 4,
+      "vol_vs_20d": 2.22,
+      "vol_vs_5d": 2.5,
+      "inst_available": true,
+      "foreign_buy_days": 0,
+      "foreign_net_5d_lots": -536,
+      "sitc_net_5d_lots": -15,
+      "dealer_net_5d_lots": 123,
+      "rsi14": 76.9,
+      "kd_cross": true,
+      "ma5": 169.8,
+      "ma20": 156.3,
+      "atr": 12.36,
+      "high_60d": 187.5,
+      "targets": {
+        "entry_low": 180.81,
+        "entry_high": 188.19,
+        "target1": 233.94,
+        "target_basis": "4倍ATR",
+        "stop_loss": 171.58,
+        "rr_ratio": 3.83
+      },
+      "tier": "A",
+      "tier_label": "嚴選",
+      "tier_note": null,
+      "related_news": [
+        "N31",
+        "N52",
+        "N53",
+        "N54",
+        "N55"
+      ]
+    }
+  ],
+  "debate_ids": [
+    "2618",
+    "2379",
+    "3706",
+    "6416",
+    "3029"
+  ],
+  "watchlist": [
+    {
+      "stock_id": "4577",
+      "name": "達航科技",
+      "pick_rank": null,
+      "close": 82.2,
+      "today_chg": -1.91,
+      "chg_5d": -11.33,
+      "score": 0,
+      "score_breakdown": {
+        "momentum": 0,
+        "chip": 0,
+        "tech": 0,
+        "theme": 0
+      },
+      "signals": [],
+      "momentum_count": 0,
+      "vol_vs_20d": 0.43,
+      "vol_vs_5d": 0.56,
+      "inst_available": true,
+      "foreign_buy_days": 0,
+      "foreign_net_5d_lots": -262,
+      "sitc_net_5d_lots": 0,
+      "dealer_net_5d_lots": -105,
+      "rsi14": 41.9,
+      "kd_cross": false,
+      "ma5": 82.64,
+      "ma20": 92.22,
+      "atr": 8.46,
+      "high_60d": 147.5,
+      "trend": {
+        "T1": false,
+        "T2": false,
+        "T3": false
+      },
+      "fail_reasons": [
+        "近 5 日跌幅超過 8%",
+        "今日成交量少於 500 張",
+        "收盤沒有站上 MA20",
+        "MA5 沒有在 MA20 之上",
+        "收盤沒有比前一日高",
+        "動能訊號只有 0 個（要 2 個）"
+      ],
+      "targets": {
+        "entry_low": 80.56,
+        "entry_high": 83.84,
+        "target1": 147.5,
+        "target_basis": "60日高點",
+        "stop_loss": 79.73,
+        "rr_ratio": 26.48
+      },
+      "related_news": []
+    }
+  ],
+  "stats": {
+    "universe": 81,
+    "fetched": 80,
+    "scan_added": 30,
+    "prefilter_passed": 22,
+    "scored_passed": 18,
+    "rr_ok": 15
+  },
+  "incomplete": [],
+  "exclude_counts": {
+    "趨勢不符": 47,
+    "動能不足": 4,
+    "X3": 2,
+    "X2": 5,
+    "X5": 3,
+    "X1": 1
+  },
+  "quality": {
+    "missing_price": [
+      "6230"
+    ],
+    "missing_inst": [],
+    "notes": [],
+    "checks": []
+  },
+  "performance": {
+    "lookback_days": 20,
+    "days_with_history": 20,
+    "total": 83,
+    "hit": 6,
+    "stopped": 46,
+    "holding": 31,
+    "no_data": 0,
+    "win_rate_pct": 11.5,
+    "avg_return_pct": -0.41,
+    "items": [
+      {
+        "stock_id": "2379",
+        "date": "2026-12-29",
+        "entry": 910.0,
+        "target1": 1122.84,
+        "stop_loss": 846.3,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": 0.77
+      },
+      {
+        "stock_id": "1514",
+        "date": "2026-12-29",
+        "entry": 79.0,
+        "target1": 107.5,
+        "stop_loss": 74.58,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": -0.25
+      },
+      {
+        "stock_id": "5483",
+        "date": "2026-12-29",
+        "entry": 163.0,
+        "target1": 229.5,
+        "stop_loss": 151.59,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": -0.92
+      },
+      {
+        "stock_id": "5388",
+        "date": "2026-12-29",
+        "entry": 113.0,
+        "target1": 135.44,
+        "stop_loss": 105.09,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": -0.44
+      },
+      {
+        "stock_id": "2377",
+        "date": "2026-12-29",
+        "entry": 127.5,
+        "target1": 170.0,
+        "stop_loss": 123.67,
+        "status": "停損",
+        "exit": 123.67,
+        "exit_date": "2026-12-30",
+        "return_pct": -3.0
+      },
+      {
+        "stock_id": "5388",
+        "date": "2026-12-28",
+        "entry": 112.5,
+        "target1": 133.66,
+        "stop_loss": 104.62,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": 0.0
+      },
+      {
+        "stock_id": "2379",
+        "date": "2026-12-28",
+        "entry": 890.0,
+        "target1": 1096.84,
+        "stop_loss": 827.7,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": 3.03
+      },
+      {
+        "stock_id": "8926",
+        "date": "2026-12-28",
+        "entry": 58.4,
+        "target1": 67.84,
+        "stop_loss": 54.31,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": -3.25
+      },
+      {
+        "stock_id": "3019",
+        "date": "2026-12-28",
+        "entry": 126.5,
+        "target1": 152.5,
+        "stop_loss": 117.84,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": -0.79
+      },
+      {
+        "stock_id": "3702",
+        "date": "2026-12-28",
+        "entry": 95.3,
+        "target1": 122.0,
+        "stop_loss": 88.63,
+        "status": "停損",
+        "exit": 88.63,
+        "exit_date": "2026-12-30",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "5388",
+        "date": "2026-12-24",
+        "entry": 109.5,
+        "target1": 128.5,
+        "stop_loss": 101.83,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": 2.74
+      },
+      {
+        "stock_id": "3706",
+        "date": "2026-12-24",
+        "entry": 75.1,
+        "target1": 87.9,
+        "stop_loss": 69.84,
+        "status": "停損",
+        "exit": 69.84,
+        "exit_date": "2026-12-28",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "6214",
+        "date": "2026-12-24",
+        "entry": 235.5,
+        "target1": 279.06,
+        "stop_loss": 219.01,
+        "status": "停損",
+        "exit": 219.01,
+        "exit_date": "2026-12-28",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "3036",
+        "date": "2026-12-24",
+        "entry": 214.5,
+        "target1": 252.22,
+        "stop_loss": 199.48,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": -3.5
+      },
+      {
+        "stock_id": "3702",
+        "date": "2026-12-24",
+        "entry": 94.7,
+        "target1": 122.0,
+        "stop_loss": 88.07,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": -6.44
+      },
+      {
+        "stock_id": "3023",
+        "date": "2026-12-23",
+        "entry": 315.0,
+        "target1": 380.84,
+        "stop_loss": 292.95,
+        "status": "停損",
+        "exit": 292.95,
+        "exit_date": "2026-12-28",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "5388",
+        "date": "2026-12-23",
+        "entry": 102.0,
+        "target1": 118.6,
+        "stop_loss": 94.86,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": 10.29
+      },
+      {
+        "stock_id": "6446",
+        "date": "2026-12-23",
+        "entry": 1445.0,
+        "target1": 1762.16,
+        "stop_loss": 1343.85,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": -1.38
+      },
+      {
+        "stock_id": "2379",
+        "date": "2026-12-23",
+        "entry": 856.0,
+        "target1": 1045.72,
+        "stop_loss": 796.08,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": 7.13
+      },
+      {
+        "stock_id": "3596",
+        "date": "2026-12-23",
+        "entry": 208.0,
+        "target1": 241.72,
+        "stop_loss": 193.44,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": -1.2
+      },
+      {
+        "stock_id": "3704",
+        "date": "2026-12-22",
+        "entry": 55.8,
+        "target1": 70.16,
+        "stop_loss": 51.89,
+        "status": "停損",
+        "exit": 51.89,
+        "exit_date": "2026-12-28",
+        "return_pct": -7.01
+      },
+      {
+        "stock_id": "2379",
+        "date": "2026-12-22",
+        "entry": 850.0,
+        "target1": 1034.0,
+        "stop_loss": 790.5,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": 7.88
+      },
+      {
+        "stock_id": "5388",
+        "date": "2026-12-22",
+        "entry": 93.2,
+        "target1": 107.48,
+        "stop_loss": 86.68,
+        "status": "達標",
+        "exit": 107.48,
+        "exit_date": "2026-12-24",
+        "return_pct": 15.32
+      },
+      {
+        "stock_id": "4540",
+        "date": "2026-12-22",
+        "entry": 67.3,
+        "target1": 87.54,
+        "stop_loss": 62.59,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": 9.66
+      },
+      {
+        "stock_id": "6526",
+        "date": "2026-12-22",
+        "entry": 925.0,
+        "target1": 1177.56,
+        "stop_loss": 860.25,
+        "status": "停損",
+        "exit": 860.25,
+        "exit_date": "2026-12-23",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "2049",
+        "date": "2026-12-21",
+        "entry": 382.5,
+        "target1": 481.06,
+        "stop_loss": 355.72,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": 0.92
+      },
+      {
+        "stock_id": "4968",
+        "date": "2026-12-21",
+        "entry": 81.1,
+        "target1": 103.5,
+        "stop_loss": 75.42,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": -0.37
+      },
+      {
+        "stock_id": "3706",
+        "date": "2026-12-21",
+        "entry": 69.7,
+        "target1": 85.0,
+        "stop_loss": 64.82,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": 0.86
+      },
+      {
+        "stock_id": "3443",
+        "date": "2026-12-21",
+        "entry": 6800.0,
+        "target1": 9232.84,
+        "stop_loss": 6324.0,
+        "status": "停損",
+        "exit": 6324.0,
+        "exit_date": "2026-12-23",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "6669",
+        "date": "2026-12-21",
+        "entry": 1675.0,
+        "target1": 2335.0,
+        "stop_loss": 1557.75,
+        "status": "停損",
+        "exit": 1557.75,
+        "exit_date": "2026-12-23",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "2049",
+        "date": "2026-12-18",
+        "entry": 348.0,
+        "target1": 443.72,
+        "stop_loss": 323.64,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": 10.92
+      },
+      {
+        "stock_id": "6919",
+        "date": "2026-12-18",
+        "entry": 85.4,
+        "target1": 110.76,
+        "stop_loss": 79.42,
+        "status": "停損",
+        "exit": 79.42,
+        "exit_date": "2026-12-28",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "4968",
+        "date": "2026-12-18",
+        "entry": 73.8,
+        "target1": 103.5,
+        "stop_loss": 69.28,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": 9.49
+      },
+      {
+        "stock_id": "3035",
+        "date": "2026-12-18",
+        "entry": 193.0,
+        "target1": 248.44,
+        "stop_loss": 179.49,
+        "status": "停損",
+        "exit": 179.49,
+        "exit_date": "2026-12-28",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "3105",
+        "date": "2026-12-18",
+        "entry": 586.0,
+        "target1": 803.28,
+        "stop_loss": 544.98,
+        "status": "停損",
+        "exit": 544.98,
+        "exit_date": "2026-12-23",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "3706",
+        "date": "2026-12-17",
+        "entry": 64.0,
+        "target1": 85.0,
+        "stop_loss": 59.52,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": 9.84
+      },
+      {
+        "stock_id": "3490",
+        "date": "2026-12-17",
+        "entry": 29.55,
+        "target1": 51.4,
+        "stop_loss": 27.48,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": -2.03
+      },
+      {
+        "stock_id": "3443",
+        "date": "2026-12-17",
+        "entry": 6895.0,
+        "target1": 9362.16,
+        "stop_loss": 6412.35,
+        "status": "停損",
+        "exit": 6412.35,
+        "exit_date": "2026-12-23",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "2049",
+        "date": "2026-12-17",
+        "entry": 320.5,
+        "target1": 414.78,
+        "stop_loss": 298.06,
+        "status": "達標",
+        "exit": 414.78,
+        "exit_date": "2026-12-22",
+        "return_pct": 29.42
+      },
+      {
+        "stock_id": "3105",
+        "date": "2026-12-17",
+        "entry": 585.0,
+        "target1": 796.28,
+        "stop_loss": 544.05,
+        "status": "停損",
+        "exit": 544.05,
+        "exit_date": "2026-12-23",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "3490",
+        "date": "2026-12-16",
+        "entry": 29.35,
+        "target1": 51.4,
+        "stop_loss": 27.3,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": -1.36
+      },
+      {
+        "stock_id": "3443",
+        "date": "2026-12-16",
+        "entry": 6605.0,
+        "target1": 9042.16,
+        "stop_loss": 6142.65,
+        "status": "停損",
+        "exit": 6142.65,
+        "exit_date": "2026-12-23",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "3035",
+        "date": "2026-12-16",
+        "entry": 185.0,
+        "target1": 238.28,
+        "stop_loss": 172.64,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": 2.16
+      },
+      {
+        "stock_id": "3661",
+        "date": "2026-12-16",
+        "entry": 4495.0,
+        "target1": 5946.44,
+        "stop_loss": 4180.35,
+        "status": "停損",
+        "exit": 4180.35,
+        "exit_date": "2026-12-24",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "6285",
+        "date": "2026-12-16",
+        "entry": 232.5,
+        "target1": 303.06,
+        "stop_loss": 216.22,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": 16.77
+      },
+      {
+        "stock_id": "7765",
+        "date": "2026-12-15",
+        "entry": 464.0,
+        "target1": 626.72,
+        "stop_loss": 431.52,
+        "status": "達標",
+        "exit": 626.72,
+        "exit_date": "2026-12-23",
+        "return_pct": 35.07
+      },
+      {
+        "stock_id": "6416",
+        "date": "2026-12-15",
+        "entry": 146.0,
+        "target1": 191.16,
+        "stop_loss": 135.78,
+        "status": "停損",
+        "exit": 135.78,
+        "exit_date": "2026-12-16",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "7750",
+        "date": "2026-12-15",
+        "entry": 1335.0,
+        "target1": 2160.0,
+        "stop_loss": 1241.55,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": 16.48
+      },
+      {
+        "stock_id": "6614",
+        "date": "2026-12-15",
+        "entry": 67.5,
+        "target1": 89.1,
+        "stop_loss": 62.77,
+        "status": "達標",
+        "exit": 89.1,
+        "exit_date": "2026-12-18",
+        "return_pct": 32.0
+      },
+      {
+        "stock_id": "5203",
+        "date": "2026-12-15",
+        "entry": 66.4,
+        "target1": 82.48,
+        "stop_loss": 61.75,
+        "status": "停損",
+        "exit": 61.75,
+        "exit_date": "2026-12-28",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "1477",
+        "date": "2026-12-08",
+        "entry": 274.0,
+        "target1": 316.16,
+        "stop_loss": 254.82,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": 3.1
+      },
+      {
+        "stock_id": "1476",
+        "date": "2026-12-08",
+        "entry": 401.5,
+        "target1": 478.94,
+        "stop_loss": 373.39,
+        "status": "停損",
+        "exit": 373.39,
+        "exit_date": "2026-12-29",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "2395",
+        "date": "2026-12-08",
+        "entry": 654.0,
+        "target1": 807.44,
+        "stop_loss": 608.22,
+        "status": "達標",
+        "exit": 807.44,
+        "exit_date": "2026-12-21",
+        "return_pct": 23.46
+      },
+      {
+        "stock_id": "3704",
+        "date": "2026-12-08",
+        "entry": 40.5,
+        "target1": 51.22,
+        "stop_loss": 37.66,
+        "status": "達標",
+        "exit": 51.22,
+        "exit_date": "2026-12-22",
+        "return_pct": 26.47
+      },
+      {
+        "stock_id": "6446",
+        "date": "2026-12-08",
+        "entry": 1315.0,
+        "target1": 1633.56,
+        "stop_loss": 1222.95,
+        "status": "停損",
+        "exit": 1222.95,
+        "exit_date": "2026-12-14",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "6526",
+        "date": "2026-12-04",
+        "entry": 755.0,
+        "target1": 972.72,
+        "stop_loss": 702.15,
+        "status": "停損",
+        "exit": 702.15,
+        "exit_date": "2026-12-07",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "4576",
+        "date": "2026-12-04",
+        "entry": 237.0,
+        "target1": 303.44,
+        "stop_loss": 220.41,
+        "status": "停損",
+        "exit": 220.41,
+        "exit_date": "2026-12-07",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "6214",
+        "date": "2026-12-04",
+        "entry": 188.5,
+        "target1": 226.5,
+        "stop_loss": 176.96,
+        "status": "停損",
+        "exit": 176.96,
+        "exit_date": "2026-12-11",
+        "return_pct": -6.12
+      },
+      {
+        "stock_id": "6213",
+        "date": "2026-12-04",
+        "entry": 586.0,
+        "target1": 885.0,
+        "stop_loss": 544.98,
+        "status": "停損",
+        "exit": 544.98,
+        "exit_date": "2026-12-07",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "3029",
+        "date": "2026-12-04",
+        "entry": 151.5,
+        "target1": 189.78,
+        "stop_loss": 140.89,
+        "status": "停損",
+        "exit": 140.89,
+        "exit_date": "2026-12-07",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "6669",
+        "date": "2026-12-03",
+        "entry": 1640.0,
+        "target1": 2570.0,
+        "stop_loss": 1538.71,
+        "status": "停損",
+        "exit": 1520.0,
+        "exit_date": "2026-12-07",
+        "return_pct": -7.32
+      },
+      {
+        "stock_id": "2317",
+        "date": "2026-12-03",
+        "entry": 228.0,
+        "target1": 276.44,
+        "stop_loss": 221.16,
+        "status": "停損",
+        "exit": 220.0,
+        "exit_date": "2026-12-07",
+        "return_pct": -3.51
+      },
+      {
+        "stock_id": "2603",
+        "date": "2026-12-03",
+        "entry": 269.5,
+        "target1": 315.06,
+        "stop_loss": 250.63,
+        "status": "停損",
+        "exit": 250.63,
+        "exit_date": "2026-12-11",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "2468",
+        "date": "2026-12-03",
+        "entry": 75.7,
+        "target1": 106.94,
+        "stop_loss": 70.4,
+        "status": "停損",
+        "exit": 70.3,
+        "exit_date": "2026-12-08",
+        "return_pct": -7.13
+      },
+      {
+        "stock_id": "2464",
+        "date": "2026-12-03",
+        "entry": 180.0,
+        "target1": 234.16,
+        "stop_loss": 167.4,
+        "status": "停損",
+        "exit": 167.4,
+        "exit_date": "2026-12-07",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "6443",
+        "date": "2026-12-02",
+        "entry": 28.85,
+        "target1": 38.57,
+        "stop_loss": 26.83,
+        "status": "停損",
+        "exit": 26.55,
+        "exit_date": "2026-12-07",
+        "return_pct": -7.97
+      },
+      {
+        "stock_id": "2603",
+        "date": "2026-12-02",
+        "entry": 256.0,
+        "target1": 299.56,
+        "stop_loss": 248.32,
+        "status": "停損",
+        "exit": 248.32,
+        "exit_date": "2026-12-14",
+        "return_pct": -3.0
+      },
+      {
+        "stock_id": "4576",
+        "date": "2026-12-02",
+        "entry": 223.0,
+        "target1": 288.16,
+        "stop_loss": 207.39,
+        "status": "停損",
+        "exit": 207.39,
+        "exit_date": "2026-12-16",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "2464",
+        "date": "2026-12-02",
+        "entry": 170.5,
+        "target1": 224.0,
+        "stop_loss": 158.56,
+        "status": "停損",
+        "exit": 158.56,
+        "exit_date": "2026-12-14",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "2484",
+        "date": "2026-12-02",
+        "entry": 61.7,
+        "target1": 94.8,
+        "stop_loss": 57.38,
+        "status": "停損",
+        "exit": 57.38,
+        "exit_date": "2026-12-07",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "2413",
+        "date": "2026-11-27",
+        "entry": 54.0,
+        "target1": 72.48,
+        "stop_loss": 50.22,
+        "status": "停損",
+        "exit": 50.22,
+        "exit_date": "2026-12-15",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "3491",
+        "date": "2026-11-27",
+        "entry": 1480.0,
+        "target1": 2080.0,
+        "stop_loss": 1376.4,
+        "status": "停損",
+        "exit": 1376.4,
+        "exit_date": "2026-12-14",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "2451",
+        "date": "2026-11-27",
+        "entry": 239.0,
+        "target1": 310.56,
+        "stop_loss": 231.83,
+        "status": "停損",
+        "exit": 231.83,
+        "exit_date": "2026-12-07",
+        "return_pct": -3.0
+      },
+      {
+        "stock_id": "2385",
+        "date": "2026-11-27",
+        "entry": 101.0,
+        "target1": 118.24,
+        "stop_loss": 93.93,
+        "status": "停損",
+        "exit": 93.93,
+        "exit_date": "2026-12-02",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "3715",
+        "date": "2026-11-26",
+        "entry": 143.5,
+        "target1": 197.58,
+        "stop_loss": 133.45,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": 9.76
+      },
+      {
+        "stock_id": "2412",
+        "date": "2026-11-26",
+        "entry": 166.5,
+        "target1": 186.94,
+        "stop_loss": 160.94,
+        "status": "停損",
+        "exit": 160.94,
+        "exit_date": "2026-12-02",
+        "return_pct": -3.34
+      },
+      {
+        "stock_id": "2597",
+        "date": "2026-11-25",
+        "entry": 193.0,
+        "target1": 219.56,
+        "stop_loss": 179.49,
+        "status": "持有中",
+        "exit": null,
+        "return_pct": 1.04
+      },
+      {
+        "stock_id": "2610",
+        "date": "2026-11-24",
+        "entry": 22.5,
+        "target1": 26.98,
+        "stop_loss": 21.55,
+        "status": "停損",
+        "exit": 21.55,
+        "exit_date": "2026-11-25",
+        "return_pct": -4.22
+      },
+      {
+        "stock_id": "3023",
+        "date": "2026-11-24",
+        "entry": 278.0,
+        "target1": 348.0,
+        "stop_loss": 259.03,
+        "status": "停損",
+        "exit": 259.03,
+        "exit_date": "2026-11-25",
+        "return_pct": -6.82
+      },
+      {
+        "stock_id": "2474",
+        "date": "2026-11-24",
+        "entry": 206.0,
+        "target1": 234.84,
+        "stop_loss": 191.58,
+        "status": "停損",
+        "exit": 191.58,
+        "exit_date": "2026-12-23",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "2618",
+        "date": "2026-11-24",
+        "entry": 48.6,
+        "target1": 58.4,
+        "stop_loss": 45.2,
+        "status": "停損",
+        "exit": 45.2,
+        "exit_date": "2026-11-25",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "9933",
+        "date": "2026-11-24",
+        "entry": 54.0,
+        "target1": 68.16,
+        "stop_loss": 50.22,
+        "status": "停損",
+        "exit": 50.22,
+        "exit_date": "2026-11-25",
+        "return_pct": -7.0
+      },
+      {
+        "stock_id": "2412",
+        "date": "2026-11-23",
+        "entry": 164.5,
+        "target1": 183.66,
+        "stop_loss": 159.56,
+        "status": "停損",
+        "exit": 159.56,
+        "exit_date": "2026-12-03",
+        "return_pct": -3.0
+      }
+    ]
+  },
+  "news": [
+    {
+      "id": "N1",
+      "source_id": "6709664",
+      "title": "96歲金融巨鱷索羅斯布局交棒！280億美元投資帝國重啟「量子基金」招牌",
+      "summary": "索羅斯重組280億美元家族辦公室，計劃2027年3月納入開放社會基金會，並將索羅斯基金管理公司更名為量子基金管理公司。 41歲兒子亞歷山大索羅斯將首度直接監督資產管理機構，Dawn Fitzpatrick續掌投資團隊。",
+      "time": "12/31 01:00",
+      "url": "https://news.cnyes.com/news/id/6709664",
+      "category": "國際",
+      "stocks": []
+    },
+    {
+      "id": "N2",
+      "source_id": "6709668",
+      "title": "馬斯克踢鐵板！SpaceX遭爆偷偷用Claude訓練Grok 特斯拉也遭停權",
+      "summary": "SpaceX工程師遭爆用Anthropic模型訓練Grok，Anthropic發現後停用SpaceX與特斯拉的模型權限，並終止數百人相關專案。 雙方雖為AI競爭對手，仍有算力合作；Anthropic與SpaceX.AI合約期限至2029年，總額最高1,205億美元。",
+      "time": "12/31 00:22",
+      "url": "https://news.cnyes.com/news/id/6709668",
+      "category": "國際",
+      "stocks": []
+    },
+    {
+      "id": "N3",
+      "source_id": "6709667",
+      "title": "盤中速報 - 防特網(FTNT-US)大漲5.02%，報218.46美元",
+      "summary": "",
+      "time": "12/31 00:16",
+      "url": "https://news.cnyes.com/news/id/6709667",
+      "category": "國際",
+      "stocks": []
+    },
+    {
+      "id": "N4",
+      "source_id": "6709517",
+      "title": "「我知道這很黑暗」！微軟AI執行長發長文 2027年15大預言說了什麼？",
+      "summary": "微軟AI執行長蘇萊曼預測，明年8月前AI可完成多數白領電腦任務。 前三大AI實驗室年度運作成本估達300億至400億美元，人形機器人出貨逾10萬台。 他警告，明年恐發生重大AI失控事件，一場災難可能迫使各國協議暫停發展。",
+      "time": "12/31 00:01",
+      "url": "https://news.cnyes.com/news/id/6709517",
+      "category": "國際",
+      "stocks": []
+    },
+    {
+      "id": "N5",
+      "source_id": "6709475",
+      "title": "AI掀新版「千禧蟲」危機？全球銀行恐砸250億美元升級加密系統",
+      "summary": "AI模型發現現有加密技術弱點，企業搶升級，資安服務需求暴增。 全球僅38%組織積極準備，歐洲銀行僅8%有具體執行計畫。 BCG估全球銀行業加速升級需250億美元，企業拖延成本恐倍增。",
+      "time": "12/30 23:28",
+      "url": "https://news.cnyes.com/news/id/6709475",
+      "category": "國際",
+      "stocks": []
+    },
+    {
+      "id": "N6",
+      "source_id": "6708967",
+      "title": "美國打擊古巴未必帶動軍工股！Bernstein：2027年國防預算成關鍵",
+      "summary": "美軍對古巴打擊規模有限，Bernstein 指對美國軍工企業直接影響不大。 更值得關注國會分歧恐延後2027年國防預算，對軍工股形成溫和壓力。",
+      "time": "12/30 23:10",
+      "url": "https://news.cnyes.com/news/id/6708967",
+      "category": "國際",
+      "stocks": []
+    },
+    {
+      "id": "N7",
+      "source_id": "6709607",
+      "title": "盤中速報 - 數據狗(DDOG-US)大漲5.05%，報204.88美元",
+      "summary": "",
+      "time": "12/30 23:05",
+      "url": "https://news.cnyes.com/news/id/6709607",
+      "category": "國際",
+      "stocks": []
+    },
+    {
+      "id": "N8",
+      "source_id": "6709589",
+      "title": "川普通話普丁後喊：我強烈感覺他想結束戰爭！俄烏將交換1404名戰俘",
+      "summary": "川普稱已與普丁通話，俄烏將在新年前完成1,404名戰俘交換，周四進行最後階段。 換俘為2022年入侵以來最大規模，俄軍卻在跨年停火前夕再度空襲烏能源、供暖及供水設施。",
+      "time": "12/30 23:00",
+      "url": "https://news.cnyes.com/news/id/6709589",
+      "category": "國際",
+      "stocks": []
+    },
+    {
+      "id": "N9",
+      "source_id": "6709596",
+      "title": "盤中速報 - Palo Alto Networks Inc(PANW-US)大漲5.05%，報533.37美元",
+      "summary": "",
+      "time": "12/30 22:59",
+      "url": "https://news.cnyes.com/news/id/6709596",
+      "category": "國際",
+      "stocks": []
+    },
+    {
+      "id": "N10",
+      "source_id": "6709595",
+      "title": "盤中速報 - 莫德納(MRNA-US)大漲5.43%，報264.63美元",
+      "summary": "",
+      "time": "12/30 22:59",
+      "url": "https://news.cnyes.com/news/id/6709595",
+      "category": "國際",
+      "stocks": []
+    },
+    {
+      "id": "N11",
+      "source_id": "6709518",
+      "title": "台海若開戰 全球市場會怎樣？分析師示警：美GDP恐減6.6% 還不只科技股遭殃",
+      "summary": "Essaye警告，2027年初生效的美國晶片出口管制若讓中國難取得先進晶片，恐升高攻台風險，影響輝達、蘋果與台積電供應鏈。 若台灣晶片供應中斷，美國GDP恐減6.6%，並可能引發成長放緩、裁員增加、標普500獲利下滑與股價重挫。",
+      "time": "12/30 21:24",
+      "url": "https://news.cnyes.com/news/id/6709518",
+      "category": "台股",
+      "stocks": [
+        "2330"
+      ]
+    },
+    {
+      "id": "N12",
+      "source_id": "6709519",
+      "title": "子女買房頭期款靠這招！跨年贈與搭婚嫁 最高可免稅2468萬元",
+      "summary": "財政部12月1日公告，2027年贈與稅免稅額由244萬元調高至273萬元。 跨年贈與搭配婚嫁100萬元免稅額，雙方父母最高可免稅移轉2468萬元。",
+      "time": "12/30 21:06",
+      "url": "https://news.cnyes.com/news/id/6709519",
+      "category": "台股",
+      "stocks": []
+    },
+    {
+      "id": "N13",
+      "source_id": "6709512",
+      "title": "TNCAP公告Q4三車評等 VOLVO XC40四星、MAZDA CX-5五星",
+      "summary": "",
+      "time": "12/30 20:45",
+      "url": "https://news.cnyes.com/news/id/6709512",
+      "category": "台股",
+      "stocks": []
+    },
+    {
+      "id": "N14",
+      "source_id": "6709474",
+      "title": "〈智慧能源週〉2027年智慧能源週徵展中 強化AIDC及微電網方案展示",
+      "summary": "",
+      "time": "12/30 20:31",
+      "url": "https://news.cnyes.com/news/id/6709474",
+      "category": "台股",
+      "stocks": []
+    },
+    {
+      "id": "N15",
+      "source_id": "6709446",
+      "title": "川普敢打古巴 習近平就敢打台灣？外媒揭北京3大顧忌",
+      "summary": "川普稱台灣屬中國、警告晶片管制恐使攻台「不可避免」，引發台北不安 彭博估台海戰爭恐損失10兆美元；習近平面臨軍事、經濟與第四任期布局壓力，傾向續等",
+      "time": "12/30 20:21",
+      "url": "https://news.cnyes.com/news/id/6709446",
+      "category": "台股",
+      "stocks": []
+    },
+    {
+      "id": "N16",
+      "source_id": "6709450",
+      "title": "明起新增2檔股票抓去關 這檔資安股近60個交易日股價狂飆3倍以上",
+      "summary": "證交所、櫃買中心公告全景軟體、台林自31日起處置至2027年1月7日，期間採2分鐘撮合。 全景軟體近30日漲158.78%、60日漲304.03%；台林近6日漲45.99%，量增17.03倍、周轉率16.75%。",
+      "time": "12/30 19:56",
+      "url": "https://news.cnyes.com/news/id/6709450",
+      "category": "台股",
+      "stocks": [
+        "5353",
+        "8272"
+      ]
+    },
+    {
+      "id": "N17",
+      "source_id": "6709449",
+      "title": "百歲人生退休需求升溫 退協啟動全齡金融五大布局",
+      "summary": "",
+      "time": "12/30 19:49",
+      "url": "https://news.cnyes.com/news/id/6709449",
+      "category": "台股",
+      "stocks": []
+    },
+    {
+      "id": "N18",
+      "source_id": "6709444",
+      "title": "台壽總座正式交接！莊中慶退休 葉栢宏接棒帶領80年老店邁向新里程",
+      "summary": "台灣人壽總經理莊中慶退休，董事會通過策略長葉栢宏接任，待主管機關核准生效。 葉栢宏具FSA、FAICT資歷，主導IFRS 17、TW-ICS接軌與商品創新，將帶台壽邁向新高峰。",
+      "time": "12/30 19:42",
+      "url": "https://news.cnyes.com/news/id/6709444",
+      "category": "台股",
+      "stocks": [
+        "2891"
+      ]
+    },
+    {
+      "id": "N19",
+      "source_id": "6709437",
+      "title": "美對中晶片禁令將殃及台灣？北京警告半導體供應鏈難逃衝擊",
+      "summary": "美國通過限制中國取得先進AI晶片出口管制法案，國台辦警告恐衝擊台灣半導體供應鏈。 朱鳳蓮批民進黨迎合美方、出賣產業利益；北京稱將反制，台灣對華府政策轉變感疑慮。",
+      "time": "12/30 19:38",
+      "url": "https://news.cnyes.com/news/id/6709437",
+      "category": "台股",
+      "stocks": [
+        "2330"
+      ]
+    },
+    {
+      "id": "N20",
+      "source_id": "6709371",
+      "title": "鈺邦明年營收及毛利率向上 伺服器比重衝5成",
+      "summary": "鈺邦估2027年伺服器營收占比近5成，CAP、V-Chip出貨比重提升，帶動營收與毛利率向上。 伺服器訂單見度約至2027年Q1，受客戶遞延與美國政策影響，2026年營收估增15%，Q4季減約2成。",
+      "time": "12/30 19:29",
+      "url": "https://news.cnyes.com/news/id/6709371",
+      "category": "台股",
+      "stocks": []
+    },
+    {
+      "id": "N21",
+      "source_id": "6709370",
+      "title": "非紅供應鏈加速擴張！投審會拍板鴻海、緯創、台達電等大廠對外投資逾459億",
+      "summary": "經濟部投審會核准11件重大投資案，對外投資8件近13億8800萬美元，鴻海、台達電、緯創等加碼美國AI與越南產能 NVIDIA增資台灣輝達15億元、鵬鼎科獲准增資20億元；巨大間接受讓大陸鼎鎂新材料股權",
+      "time": "12/30 19:26",
+      "url": "https://news.cnyes.com/news/id/6709370",
+      "category": "台股",
+      "stocks": []
+    },
+    {
+      "id": "N22",
+      "source_id": "6709368",
+      "title": "台灣高鐵通車20年來最大規模改點 將增班近3成",
+      "summary": "高鐵自2027/3/15起採新世代時刻表，未來二年周班次由1134班增至1457班，增幅逾28%。 尖峰每小時7班升至10班，台中站北上最長候車24分鐘縮至14分鐘，2027/7起導入N700ST。",
+      "time": "12/30 19:00",
+      "url": "https://news.cnyes.com/news/id/6709368",
+      "category": "台股",
+      "stocks": [
+        "2633"
+      ]
+    },
+    {
+      "id": "N23",
+      "source_id": "6709351",
+      "title": "威強電取得IEC 62443-4-1國際認證 強化產品開發生命週期資安管理",
+      "summary": "威強電取得DEKRA德凱評估的IEC 62443-4-1國際認證，確認產品安全開發流程符合標準，並將持續強化產品生命週期資安管理。 威強電已建PSIRT、加入FIRST並導入SBOM，將協助客戶處理漏洞與更新，同時推進歐盟CRA合規準備。",
+      "time": "12/30 18:24",
+      "url": "https://news.cnyes.com/news/id/6709351",
+      "category": "台股",
+      "stocks": []
+    },
+    {
+      "id": "N24",
+      "source_id": "6709295",
+      "title": "智雲科技攜手力悅資訊推廣FaceLocker 強化企業委外維運資安防護",
+      "summary": "智冠旗下智雲科技今與力悅資訊簽經銷合作，推廣FaceLocker持續人臉身分驗證，鎖定企業委外維運與遠端操作資安需求。 FaceLocker以Edge AI本地端持續驗證身分，偵測離座、冒用與翻拍風險，支援PC與VDI並供管理查核。",
+      "time": "12/30 18:11",
+      "url": "https://news.cnyes.com/news/id/6709295",
+      "category": "台股",
+      "stocks": []
+    },
+    {
+      "id": "N25",
+      "source_id": "6709294",
+      "title": "〈台幣〉一度升破33元關卡 收貶2.5分至33.05元",
+      "summary": "新台幣今收33.05元、貶2.5分，盤中一度升至32.998元，午盤後買匯轉強，高低差1.26角。 年底實質拋補需求湧現、成交量略放大；美元指數小彈。",
+      "time": "12/30 18:05",
+      "url": "https://news.cnyes.com/news/id/6709294",
+      "category": "台股",
+      "stocks": []
+    },
+    {
+      "id": "N26",
+      "source_id": "6709277",
+      "title": "達明憑工業資安三層面布局實體AI 強化市場營運競爭力",
+      "summary": "達明(4585-TW)布局Physical AI，從資安管理、開發流程到產品防護強化競爭力 已取得ISO/IEC 27001、IEC 62443認證，TM AI Cobot S系列成全球首家IEC 62443-4-2 SL2認證廠商",
+      "time": "12/30 18:01",
+      "url": "https://news.cnyes.com/news/id/6709277",
+      "category": "台股",
+      "stocks": [
+        "4585"
+      ]
+    },
+    {
+      "id": "N27",
+      "source_id": "6709279",
+      "title": "反映生產成本攀升 華新明年1月304及316每公噸分別漲1000元及6000元",
+      "summary": "",
+      "time": "12/30 18:01",
+      "url": "https://news.cnyes.com/news/id/6709279",
+      "category": "台股",
+      "stocks": [
+        "1605"
+      ]
+    },
+    {
+      "id": "N28",
+      "source_id": "6709275",
+      "title": "愛爾達「VISION 2030」三大經營策略啟動 明年突破格局",
+      "summary": "愛爾達2026年前三季營收13.58億元、年增69.25%，EPS 4.45元，已超越2025全年4.03元 取得2028歐國盃台灣轉播總代理，並布局洛杉磯奧運、2030世界盃與亞運等賽事版權",
+      "time": "12/30 17:57",
+      "url": "https://news.cnyes.com/news/id/6709275",
+      "category": "台股",
+      "stocks": [
+        "8487"
+      ]
+    },
+    {
+      "id": "N29",
+      "source_id": "6709273",
+      "title": "科明掛牌上櫃後連兩日上揚 三大業務擴張助攻明年營收雙位數增",
+      "summary": "",
+      "time": "12/30 17:49",
+      "url": "https://news.cnyes.com/news/id/6709273",
+      "category": "台股",
+      "stocks": [
+        "7881"
+      ]
+    },
+    {
+      "id": "N30",
+      "source_id": "6709270",
+      "title": "主流資安領軍大漲、跌深AI股震盪反彈、年底封關力拼4萬點",
+      "summary": "台股開低走高漲301.47點、收39,075.91點，成交值約4,584億元；台積電漲1.64%，資安、網通、光通訊、航運族群轉強。 法人稱AI長線趨勢未變，2027年聚焦低軌衛星、資安/PQC、機器人；操作採買黑不買紅、分批低接。",
+      "time": "12/30 17:45",
+      "url": "https://news.cnyes.com/news/id/6709270",
+      "category": "台股",
+      "stocks": []
+    },
+    {
+      "id": "N31",
+      "source_id": "6709256",
+      "title": "台股4萬?凌晨有變數?!提前卡位主流股?!",
+      "summary": "台股開低走高收39075.91點、漲301.47點；外資賣超164.4億，三大法人合計賣超85.43億。 美股科技股走弱、費半跌1.94%；台積電擴大美國布局，鴻海、聯發科、資安股受關注。",
+      "time": "12/30 17:40",
+      "url": "https://news.cnyes.com/news/id/6709256",
+      "category": "台股",
+      "stocks": [
+        "1416",
+        "1452",
+        "2317",
+        "2330",
+        "2427",
+        "2454",
+        "2464",
+        "2466",
+        "2471",
+        "2480",
+        "3014",
+        "3022",
+        "3029",
+        "3147",
+        "3163",
+        "3363",
+        "4556",
+        "4953",
+        "5212",
+        "5353",
+        "5489",
+        "6112",
+        "6214",
+        "6538",
+        "6541",
+        "6588",
+        "6614",
+        "6690",
+        "6697",
+        "6706",
+        "6751",
+        "6752",
+        "6902",
+        "7714",
+        "7765",
+        "7767",
+        "8272",
+        "8374"
+      ]
+    },
+    {
+      "id": "N32",
+      "source_id": "6709258",
+      "title": "台股量能不繼 外資終結連4買轉賣超164億元三大法人齊買這兩檔",
+      "summary": "台股今收漲301.47點至39075.91點，尾盤在特定買盤拉抬權值股下收復3萬9000點，成交值4584.11億元。 外資現貨轉賣超164.41億元，三大法人合計賣超85.44億元；國安基金與限空令續行，市場關注12月營收。",
+      "time": "12/30 17:29",
+      "url": "https://news.cnyes.com/news/id/6709258",
+      "category": "台股",
+      "stocks": [
+        "2330",
+        "2454"
+      ]
+    },
+    {
+      "id": "N33",
+      "source_id": "6709255",
+      "title": "台灣大策略結盟伊藤忠商事 拓展日本、東南亞及美國市場跨境ICT服務",
+      "summary": "台灣大與伊藤忠商事簽MOU組策略聯盟，攜手精誠、伊藤忠科技拓展日本、東南亞、美國跨境ICT服務。 同步推「台灣大資安」品牌，整合多家資安公司，提供全生命週期防護並布局PQC。",
+      "time": "12/30 17:19",
+      "url": "https://news.cnyes.com/news/id/6709255",
+      "category": "台股",
+      "stocks": [
+        "3045",
+        "6214"
+      ]
+    },
+    {
+      "id": "N34",
+      "source_id": "6709204",
+      "title": "台股封關藏玄機！元月行情誰領軍？",
+      "summary": "台股量縮尾盤拉抬，台積電、聯發科撐盤，新台幣緩升，外資買盤回籠，市場看好2027元月行情 39,000點為關鍵壓力；AI股估值偏低，台達電、緯穎受關注，瑞銀指資料中心電力不足推升升級需求",
+      "time": "12/30 16:53",
+      "url": "https://news.cnyes.com/news/id/6709204",
+      "category": "台股",
+      "stocks": []
+    },
+    {
+      "id": "N35",
+      "source_id": "6709203",
+      "title": "泰谷光通訊800G雷射晶粒試產成功 拚明年Q2量產力拚轉盈",
+      "summary": "泰谷成功開發CWLD高功率長波長雷射二極體晶粒，已進入試產，主力70mW產品對應800G光轉換器，預計2027年第二季量產。 公司透過5億元可轉債購設備、增資案改善每股淨值，並調整產品組合；前三季半導體營收占35%至38%。",
+      "time": "12/30 16:49",
+      "url": "https://news.cnyes.com/news/id/6709203",
+      "category": "台股",
+      "stocks": [
+        "3339"
+      ]
+    },
+    {
+      "id": "N36",
+      "source_id": "6709202",
+      "title": "台灣平均每戶人口降至2.33人 新光人壽升級「安家守護」助強化經濟防線",
+      "summary": "",
+      "time": "12/30 16:48",
+      "url": "https://news.cnyes.com/news/id/6709202",
+      "category": "台股",
+      "stocks": []
+    },
+    {
+      "id": "N37",
+      "source_id": "6709206",
+      "title": "美股期貨齊揚、外資假期結束！台股搶跑法說行情，封關前補漲劇本曝光",
+      "summary": "台股開低走高漲301.47點至39075.91點，新台幣轉強、外資回頭，市場看好提前反映台積電法說行情。 盤面資金輪動快，資安族群領漲，布局聚焦主動式ETF、ABF載板、PCB與台積電供應鏈。",
+      "time": "12/30 16:46",
+      "url": "https://news.cnyes.com/news/id/6709206",
+      "category": "台股",
+      "stocks": [
+        "2330",
+        "8021"
+      ]
+    },
+    {
+      "id": "N38",
+      "source_id": "6709191",
+      "title": "LINE Pay Money上線一年用戶衝破500萬 首季推乘車碼最高50%回饋",
+      "summary": "",
+      "time": "12/30 16:33",
+      "url": "https://news.cnyes.com/news/id/6709191",
+      "category": "台股",
+      "stocks": []
+    },
+    {
+      "id": "N39",
+      "source_id": "6709189",
+      "title": "友勁PQC交換器估明年問世 400G光交換器少量出貨拚2027年大幅成長",
+      "summary": "",
+      "time": "12/30 16:25",
+      "url": "https://news.cnyes.com/news/id/6709189",
+      "category": "台股",
+      "stocks": [
+        "6142"
+      ]
+    },
+    {
+      "id": "N40",
+      "source_id": "6708361",
+      "title": "〈台股盤前要聞〉凱基金廢止現增案、台股封關倒數外資連四買",
+      "summary": "",
+      "time": "12/30 05:10",
+      "url": "https://news.cnyes.com/news/id/6708361",
+      "category": "盤勢",
+      "stocks": [
+        "2883",
+        "6245"
+      ]
+    },
+    {
+      "id": "N41",
+      "source_id": "",
+      "title": "2618 長榮航- 影／桃機行李等逾2小時陳世凱要求三家地勤業者建立互援機制- 股市爆料同學會",
+      "summary": "",
+      "time": "",
+      "url": "https://www.cmoney.tw/forum/article/192835932",
+      "category": "個股",
+      "source": "CMoney",
+      "stocks": [
+        "2618"
+      ]
+    },
+    {
+      "id": "N42",
+      "source_id": "",
+      "title": "【1222台股盤前】大盤暴漲千點強攻站回月線！外資回補逾四百億，外本比策略鎖定【6285 啟碁】、【4915 致伸】、【2618 長榮航】｜豐雲學堂2026 年 12 月",
+      "summary": "",
+      "time": "",
+      "url": "https://www.sinotrade.com.tw/richclub/MarketTrends/-1222%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%89%8D-%E5%A4%A7%E7%9B%A4%E6%9A%B4%E6%BC%B2%E5%8D%83%E9%BB%9E%E5%BC%B7%E6%94%BB%E7%AB%99%E5%9B%9E%E6%9C%88%E7%B7%9A-%E5%A4%96%E8%B3%87%E5%9B%9E%E8%A3%9C%E9%80%BE%E5%9B%9B%E7%99%BE%E5%84%84-%E5%A4%96%E6%9C%AC%E6%AF%94%E7%AD%96%E7%95%A5%E9%8E%96%E5%AE%9A-6285-%E5%95%9F%E7%A2%81---4915-%E8%87%B4%E4%BC%B8---2618-%E9%95%B7%E6%A6%AE%E8%88%AA--6b28ea6ba4dfd921e2ed209d",
+      "category": "個股",
+      "source": "永豐金證券",
+      "stocks": [
+        "2618"
+      ]
+    },
+    {
+      "id": "N43",
+      "source_id": "",
+      "title": "12檔領先攻高股力拚續航 瑞昱、陽明等近五日獲法人買超逾500張 | 市場焦點 | 證券",
+      "summary": "",
+      "time": "",
+      "url": "https://money.udn.com/money/story/5607/9971680",
+      "category": "個股",
+      "source": "經濟日報",
+      "stocks": [
+        "2379"
+      ]
+    },
+    {
+      "id": "N44",
+      "source_id": "",
+      "title": "【首席分析師追蹤報告】瑞昱(2379)：車用乙太網路與網通晶片撐盤，2027Q1調價轉嫁與存貨去化成關鍵變數",
+      "summary": "",
+      "time": "",
+      "url": "https://vocus.cc/article/6b3500cefd8978000164b50b",
+      "category": "個股",
+      "source": "vocus.cc",
+      "stocks": [
+        "2379"
+      ]
+    },
+    {
+      "id": "N45",
+      "source_id": "",
+      "title": "2379 瑞昱 - Allmoney趨勢權證APP 選項中（多方攻擊股） 請參考 - 股市爆料同學會",
+      "summary": "",
+      "time": "",
+      "url": "https://www.cmoney.tw/forum/article/192836696",
+      "category": "個股",
+      "source": "CMoney",
+      "stocks": [
+        "2379"
+      ]
+    },
+    {
+      "id": "N46",
+      "source_id": "",
+      "title": "【即時新聞】瑞昱受惠規格升級與PC產品回溫，法人調高獲利與目標價！",
+      "summary": "",
+      "time": "",
+      "url": "https://cmnews.com.tw/article/newsyoudeservetoknow-49acec94-042d-11f2-bed8-d02cfdef9c7f",
+      "category": "個股",
+      "source": "CMoney投資網誌",
+      "stocks": [
+        "2379"
+      ]
+    },
+    {
+      "id": "N47",
+      "source_id": "",
+      "title": "神達:公告本公司115年現金增資收足股款暨增資基準日",
+      "summary": "",
+      "time": "",
+      "url": "https://news.cnyes.com/news/id/6709129",
+      "category": "個股",
+      "source": "鉅亨網",
+      "stocks": [
+        "3706"
+      ]
+    },
+    {
+      "id": "N48",
+      "source_id": "",
+      "title": "【最新消息】Google資安事件發酵，瑞祺電通、安碁資訊、敦陽科創高-起漲K線",
+      "summary": "",
+      "time": "",
+      "url": "https://cmnews.com.tw/article/supertrendk-303eff00-0443-11f2-b2fc-1cbe007e147d",
+      "category": "個股",
+      "source": "CMoney投資網誌",
+      "stocks": [
+        "6416"
+      ]
+    },
+    {
+      "id": "N49",
+      "source_id": "",
+      "title": "今日漲停股｜網通資安、機器人與生醫逆勢領漲，瑞祺電通、中再保、台林領軍亮燈1228｜豐雲學堂2026 年 12 月",
+      "summary": "",
+      "time": "",
+      "url": "https://www.sinotrade.com.tw/richclub/MarketTrends/%E4%BB%8A%E6%97%A5%E6%BC%B2%E5%81%9C%E8%82%A1-%E7%B6%B2%E9%80%9A%E8%B3%87%E5%AE%89-%E6%A9%9F%E5%99%A8%E4%BA%BA%E8%88%87%E7%94%9F%E9%86%AB%E9%80%86%E5%8B%A2%E9%A0%98%E6%BC%B2-%E7%91%9E%E7%A5%BA%E9%9B%BB%E9%80%9A-%E4%B8%AD%E5%86%8D%E4%BF%9D-%E5%8F%B0%E6%9E%97%E9%A0%98%E8%BB%8D%E4%BA%AE%E7%87%88-1228-6b32035235b0332243691649",
+      "category": "個股",
+      "source": "永豐金證券",
+      "stocks": [
+        "6416"
+      ]
+    },
+    {
+      "id": "N50",
+      "source_id": "",
+      "title": "【13:08 即時新聞】瑞祺電通(6416)盤中走強，資安訂單提前布局成焦點",
+      "summary": "",
+      "time": "",
+      "url": "https://cmnews.com.tw/article/cmoneyairesearcher-11bd616f-040f-11f2-8d87-f6b0f22c0605",
+      "category": "個股",
+      "source": "CMoney投資網誌",
+      "stocks": [
+        "6416"
+      ]
+    },
+    {
+      "id": "N51",
+      "source_id": "",
+      "title": "樺漢將整合瑞祺電通與NERA，未來想像空間大",
+      "summary": "",
+      "time": "",
+      "url": "https://www.ttv.com.tw/finance/view/?i=1220263010050AC6AF781428471CAEF3CDBF94571A4DAEE8&from=587",
+      "category": "個股",
+      "source": "台視全球資訊網",
+      "stocks": [
+        "6416"
+      ]
+    },
+    {
+      "id": "N52",
+      "source_id": "",
+      "title": "零壹、台表科 選長天期",
+      "summary": "",
+      "time": "",
+      "url": "https://money.udn.com/money/story/5739/9971738",
+      "category": "個股",
+      "source": "經濟日報",
+      "stocks": [
+        "3029"
+      ]
+    },
+    {
+      "id": "N53",
+      "source_id": "",
+      "title": "盤中速報 - 零壹(3029)股價拉至漲停，漲停價187.5元，成交25,221張",
+      "summary": "",
+      "time": "",
+      "url": "https://tw.tradingview.com/news/cnyes:8faf2888aacdf:0/",
+      "category": "個股",
+      "source": "TradingView",
+      "stocks": [
+        "3029"
+      ]
+    },
+    {
+      "id": "N54",
+      "source_id": "",
+      "title": "3029 零壹 - 好消息是零壹從90幾放到現在180了，壞消息是台星科從170... - 股市爆料同學會",
+      "summary": "",
+      "time": "",
+      "url": "https://www.cmoney.tw/forum/article/192791781",
+      "category": "個股",
+      "source": "CMoney",
+      "stocks": [
+        "3029"
+      ]
+    },
+    {
+      "id": "N55",
+      "source_id": "",
+      "title": "【12:21 即時新聞】零壹(3029)盤中走強，資安與備份復原題材受關注",
+      "summary": "",
+      "time": "",
+      "url": "https://cmnews.com.tw/article/cmoneyairesearcher-929d74b2-0408-11f2-8ab6-5371ca2af569",
+      "category": "個股",
+      "source": "CMoney投資網誌",
+      "stocks": [
+        "3029"
+      ]
+    }
+  ]
+}
